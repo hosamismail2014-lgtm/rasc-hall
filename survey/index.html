@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#0a2a44">
+<title>استبانة تقييم أنشطة البحث العلمي</title>
+<style>
+:root{--n:#0a2a44;--t:#0f6e63;--t2:#17b6a4;--g:#b88d3a;--g2:#f0c96a;--b:#dbe5ec;--m:#5b7189;--bg:#eef3f7;--r:18px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0}
+body{font-family:Cairo,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:#16324a;min-height:100vh;line-height:1.8;background-image:radial-gradient(900px 420px at 100% -5%,#17b6a433,transparent),radial-gradient(800px 480px at -10% 110%,#7c5cff22,transparent)}
+button,input,textarea{font-family:inherit}
+.wrap{max-width:820px;margin:0 auto;padding:14px 14px calc(96px + env(safe-area-inset-bottom))}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(120deg,#06192b,#0a2a44 55%,#00465a);color:#fff;border-radius:0 0 22px 22px;padding:12px 16px 10px;box-shadow:0 10px 30px rgba(6,25,43,.28)}
+.top .row{display:flex;align-items:center;gap:10px}.top b{font-size:15px;flex:1;line-height:1.5}.top small{opacity:.8;font-size:11.5px;display:block;font-weight:400}
+.net{font-size:11px;background:rgba(255,255,255,.14);border-radius:99px;padding:3px 10px;display:flex;gap:6px;align-items:center;white-space:nowrap}.dot{width:8px;height:8px;border-radius:50%;background:#f59e0b}.dot.ok{background:#34d399;box-shadow:0 0 0 3px #34d39944}
+.bar{height:7px;background:rgba(255,255,255,.18);border-radius:9px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g2),var(--t2));border-radius:9px;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.card{background:#fff;border:1px solid var(--b);border-radius:var(--r);padding:18px;margin-top:14px;box-shadow:0 8px 28px rgba(10,42,68,.07);animation:up .35s ease}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+h1{font-size:22px;margin:0 0 6px;color:var(--n)}h2{font-size:17px;margin:0 0 4px;color:var(--n)}p{margin:6px 0}.mut{color:var(--m);font-size:13px}
+.hero{background:linear-gradient(135deg,#0a2a44,#00566a 60%,#0f6e63);color:#fff;border:0;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;inset:auto -40px -60px auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,#f0c96a55,transparent 65%)}
+.hero h1{color:#fff}.hero .mut{color:#cfe6ee}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:99px;padding:3px 12px;font-size:12.5px}
+.pill{display:flex;gap:10px;align-items:flex-start;background:#f0f8f6;border:1px solid #cfe8e2;border-radius:14px;padding:10px 12px;margin:8px 0;font-size:13px}.pill i{font-style:normal;font-size:18px}
+.btn{border:0;border-radius:14px;padding:12px 20px;font-weight:700;font-size:15px;cursor:pointer;background:linear-gradient(120deg,var(--t),#0b8a7c);color:#fff;box-shadow:0 6px 16px rgba(15,110,99,.3);transition:transform .15s}.btn:active{transform:scale(.97)}.btn.g{background:#fff;color:var(--n);border:1px solid var(--b);box-shadow:none}.btn.gold{background:linear-gradient(120deg,var(--g),#d4a94f)}
+.btn[disabled]{opacity:.5}
+.q{padding:14px 0;border-top:1px dashed var(--b)}.q:first-of-type{border-top:0}.q.err{background:#fff5f4;border-radius:12px;padding:12px;margin:6px -6px;animation:sh .35s}.q.err .qt{color:#b42318}
+@keyframes sh{20%,60%{transform:translateX(5px)}40%,80%{transform:translateX(-5px)}}
+.qt{font-size:15px;font-weight:600;color:#10283d}.qt .n{display:inline-block;min-width:26px;height:26px;border-radius:8px;background:#e7f1f6;color:var(--n);font-size:12.5px;text-align:center;line-height:26px;margin-left:8px;font-weight:700}.req{color:#c0392b;margin-inline-start:4px}
+.lk{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:10px}.lk button{border:1.5px solid var(--b);background:#fff;border-radius:13px;padding:9px 2px 7px;cursor:pointer;font-size:11px;color:var(--m);line-height:1.35;transition:all .15s;display:flex;flex-direction:column;align-items:center;gap:3px}
+.lk button b{font-size:19px;color:var(--n);line-height:1}.lk button:active{transform:scale(.95)}
+.lk button.on{color:#fff;border-color:transparent;box-shadow:0 6px 14px rgba(0,0,0,.18);transform:translateY(-2px)}.lk button.on b{color:#fff}
+.lk button.v1.on{background:#d64545}.lk button.v2.on{background:#ee8a3c}.lk button.v3.on{background:#c9a227}.lk button.v4.on{background:#4aa87a}.lk button.v5.on{background:#0f8a6a}
+.na{margin-top:7px;font-size:12px}.na button{border:0;background:none;color:var(--m);text-decoration:underline;cursor:pointer;padding:2px 0}.na button.on{color:var(--n);font-weight:700;text-decoration:none;background:#e7f1f6;border-radius:8px;padding:2px 10px}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.opts button{border:1.5px solid var(--b);background:#fff;border-radius:99px;padding:8px 16px;cursor:pointer;font-size:14px;color:#244;transition:all .15s}.opts button.on{background:var(--n);color:#fff;border-color:var(--n)}
+textarea{width:100%;min-height:96px;border:1.5px solid var(--b);border-radius:14px;padding:11px 13px;font-size:14.5px;resize:vertical;margin-top:8px;background:#fcfdfe;color:#16324a}textarea:focus,input:focus{outline:2px solid #17b6a466;border-color:var(--t2)}
+.nps{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;margin-top:10px;direction:ltr}.nps button{border:1.5px solid var(--b);background:#fff;border-radius:10px;padding:10px 0;cursor:pointer;font-weight:700;color:var(--n);font-size:14px}.nps button.on{background:var(--t);color:#fff;border-color:var(--t)}
+.nl{display:flex;justify-content:space-between;font-size:11.5px;color:var(--m);margin-top:4px}
+.foot{position:fixed;inset:auto 0 0 0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-top:1px solid var(--b);padding:10px 14px calc(10px + env(safe-area-inset-bottom));z-index:30}
+.foot .in{max-width:820px;margin:0 auto;display:flex;gap:10px;align-items:center}.foot .sp{flex:1;font-size:12px;color:var(--m)}
+.big{text-align:center;padding:30px 10px}.big .em{font-size:58px;line-height:1.1}.code{display:inline-block;background:#0a2a44;color:#f0c96a;border-radius:12px;padding:8px 18px;font:700 18px/1.4 ui-monospace,Menlo,monospace;letter-spacing:2px;direction:ltr;margin:10px 0}
+.sec-ic{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--t),var(--t2));color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;flex:none}.sh{display:flex;gap:12px;align-items:center;margin-bottom:6px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:10px 0}.sum div{background:#f3f8fb;border-radius:14px;padding:10px 12px;font-size:12.5px;color:var(--m)}.sum b{display:block;font-size:20px;color:var(--n)}
+.toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:#0a2a44;color:#fff;border-radius:12px;padding:9px 16px;font-size:13px;z-index:50;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media (max-width:520px){.lk button{font-size:10px}.lk button b{font-size:17px}h1{font-size:19px}.card{padding:14px}}
+@media print{.foot,.top{display:none}}
+</style></head><body>
+<div class="top"><div class="row"><div style="flex:1"><b id="tt">استبانة تقييم أنشطة البحث العلمي</b><small id="ts"></small></div><span class="net" id="net"><span class="dot"></span><span>جارٍ الاتصال…</span></span></div><div class="bar"><i id="pb"></i></div></div>
+<div class="wrap" id="app"><div class="card big"><div class="em">⏳</div><h2>جارٍ تحميل الاستبانة…</h2><p class="mut">يتم الاتصال بالخادم المشفّر</p></div></div>
+<div class="foot" id="foot" style="display:none"><div class="in"><button class="btn g" id="bk">السابق</button><div class="sp" id="fs"></div><button class="btn" id="nx">التالي</button></div></div>
+<script>
+function makeKit(k) {
+    var te = new TextEncoder(), td = new TextDecoder(), KEY = null;
+    function b2u(buf) { var b = new Uint8Array(buf), s = ''; for (var i = 0; i < b.length; i++) s += String.fromCharCode(b[i]); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
+    function u2b(s) { s = String(s).replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; var r = atob(s), b = new Uint8Array(r.length); for (var i = 0; i < r.length; i++) b[i] = r.charCodeAt(i); return b; }
+    function key() { return KEY || (KEY = crypto.subtle.importKey('raw', u2b(k), 'AES-GCM', false, ['encrypt', 'decrypt'])); }
+    async function z(bytes) { if (typeof CompressionStream === 'undefined') return null; try { var cs = new CompressionStream('deflate-raw'), w = cs.writable.getWriter(); w.write(bytes); w.close(); return new Uint8Array(await new Response(cs.readable).arrayBuffer()); } catch (e) { return null; } }
+    async function uz(bytes) { var ds = new DecompressionStream('deflate-raw'), w = ds.writable.getWriter(); w.write(bytes); w.close(); return new Uint8Array(await new Response(ds.readable).arrayBuffer()); }
+    return {
+      b2u: b2u, u2b: u2b,
+      enc: async function (o) { var raw = te.encode(JSON.stringify(o)), zz = raw.length > 600 ? await z(raw) : null, body = zz && zz.length < raw.length ? zz : raw, flag = body === zz ? 1 : 0, iv = crypto.getRandomValues(new Uint8Array(12)), ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, await key(), body); var all = new Uint8Array(13 + ct.byteLength); all[0] = flag; all.set(iv, 1); all.set(new Uint8Array(ct), 13); return b2u(all); },
+      dec: async function (s) { var all = u2b(s), pt = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: all.slice(1, 13) }, await key(), all.slice(13))); if (all[0] === 1) pt = await uz(pt); return JSON.parse(td.decode(pt)); }
+    };
+  }
+function makeBus(OPT, kit) {
+    OPT = OPT || {};
+    var brokers = (OPT.brokers || []).filter(function (u) { return /^wss?:\/\//i.test(String(u || '')); }).slice(0, 5);
+    var ntfyBase = String(OPT.ntfy || '').replace(/\/+$/, ''), ntfyMode = OPT.ntfyMode || 'fallback', pref = OPT.prefix || 'rascev/';
+    var te = new TextEncoder(), td = new TextDecoder();
+    var subs = {}, seen = {}, seenQ = [], listeners = [], closed = false, ntfySubs = {}, NT = { st: ntfyBase ? 'wait' : 'off', err: '' };
+    function rid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 9); }
+    function emit() { var s = status(); listeners.slice().forEach(function (f) { try { f(s); } catch (e) { } }); }
+    function mark(u) { if (!u) return false; if (seen[u]) return true; seen[u] = 1; seenQ.push(u); if (seenQ.length > 4000) delete seen[seenQ.shift()]; return false; }
+    function deliver(topic, obj, meta) { if (!obj || typeof obj !== 'object') return; if (mark(obj._u)) return; var L = (subs[topic] || []).slice(); Object.keys(subs).forEach(function (p) { if (/\/#$/.test(p) && topic.indexOf(p.slice(0, -1)) === 0) L = L.concat(subs[p]); }); if (!L.length) return; meta = Object.assign({ topic: topic }, meta || {}); L.forEach(function (f) { try { f(obj, meta || {}); } catch (e) { try { console.warn('[bus]', e); } catch (x) { } } }); }
+    function str(s) { var b = te.encode(s), o = new Uint8Array(2 + b.length); o[0] = b.length >> 8; o[1] = b.length & 255; o.set(b, 2); return o; }
+    function rlen(n) { var o = []; do { var d = n % 128; n = Math.floor(n / 128); if (n > 0) d |= 128; o.push(d); } while (n > 0); return o; }
+    function pkt(h, parts) { var len = parts.reduce(function (s, p) { return s + p.length; }, 0), L = rlen(len), o = new Uint8Array(1 + L.length + len), i = 0; o[i++] = h; L.forEach(function (x) { o[i++] = x; }); parts.forEach(function (p) { o.set(p, i); i += p.length; }); return o; }
+    function Broker(url) {
+      var B = { url: url, st: 'wait', ws: null, buf: new Uint8Array(0), pid: 1, tries: 0, last: 0, ping: 0, rt: 0, ok: 0, err: '' };
+      B.name = (String(url).match(/^wss?:\/\/([^/:]+)/i) || [0, url])[1];
+      function send(u8) { try { if (B.ws && B.ws.readyState === 1) { B.ws.send(u8); return true; } } catch (e) { } return false; }
+      function subOne(t) { var id = (B.pid = (B.pid % 65000) + 1); send(pkt(0x82, [new Uint8Array([id >> 8, id & 255]), str(t), new Uint8Array([0])])); }
+      B.sub = function (t) { if (B.st === 'open') subOne(t); };
+      B.pub = function (t, payload, retain) { if (B.st !== 'open') return false; return send(pkt(0x30 | (retain ? 1 : 0), [str(t), te.encode(payload)])); };
+      function onPkt(type, flags, body) {
+        if (type === 2) { if (body[1] === 0) { B.st = 'open'; B.tries = 0; B.ok = Date.now(); B.err = ''; Object.keys(subs).forEach(subOne); emit(); } else { B.err = 'رفض الخادم'; try { B.ws.close(); } catch (e) { } } return; }
+        if (type === 3) { var tl = (body[0] << 8) | body[1], topic = td.decode(body.slice(2, 2 + tl)), off = 2 + tl; if (((flags >> 1) & 3) > 0) off += 2; var pl = td.decode(body.slice(off)); if (!pl) return; kit.dec(pl).then(function (o) { deliver(topic, o, { via: 'mqtt', b: B.name, retained: !!(flags & 1) }); }, function () { }); }
+      }
+      function feed(u8) { var a = new Uint8Array(B.buf.length + u8.length); a.set(B.buf); a.set(u8, B.buf.length); B.buf = a; while (B.buf.length >= 2) { var mul = 1, len = 0, i = 1, d; do { if (i >= B.buf.length) return; d = B.buf[i++]; len += (d & 127) * mul; mul *= 128; } while (d & 128 && i < 5); if (B.buf.length < i + len) return; var h = B.buf[0]; onPkt(h >> 4, h & 15, B.buf.slice(i, i + len)); B.buf = B.buf.slice(i + len); } }
+      B.connect = function () {
+        if (closed) return; clearTimeout(B.rt); B.st = 'wait'; B.buf = new Uint8Array(0); var ws;
+        try { ws = new WebSocket(url, ['mqtt']); } catch (e) { B.err = e.message; return retry(); }
+        B.ws = ws; ws.binaryType = 'arraybuffer';
+        var to = setTimeout(function () { if (B.st !== 'open') { B.err = 'انتهت المهلة'; try { ws.close(); } catch (e) { } } }, 9000);
+        ws.onopen = function () { var cid = 'rev' + Math.random().toString(36).slice(2, 12); send(pkt(0x10, [new Uint8Array([0, 4, 77, 81, 84, 84, 4, 2, 0, 40]), str(cid)])); };
+        ws.onmessage = function (ev) { B.last = Date.now(); if (ev.data instanceof ArrayBuffer) feed(new Uint8Array(ev.data)); };
+        ws.onerror = function () { B.err = B.err || 'تعذّر الاتصال'; };
+        ws.onclose = function () { clearTimeout(to); var was = B.st === 'open'; B.st = closed ? 'off' : 'err'; if (B.ws === ws) B.ws = null; emit(); if (!closed) retry(was); };
+      };
+      function retry(was) { B.tries++; var ms = was ? 800 : Math.min(20000, 1200 * Math.pow(1.6, Math.min(B.tries, 8))); B.rt = setTimeout(B.connect, ms); }
+      B.tick = function () { if (B.st !== 'open') return; var now = Date.now(); if (now - B.ping > 20000) { B.ping = now; send(new Uint8Array([0xC0, 0])); } if (B.last && now - B.last > 65000) { try { B.ws.close(); } catch (e) { } } };
+      B.close = function () { clearTimeout(B.rt); try { send(new Uint8Array([0xE0, 0])); B.ws && B.ws.close(); } catch (e) { } B.st = 'off'; };
+      return B;
+    }
+    var BR = brokers.map(Broker); BR.forEach(function (b) { b.connect(); });
+    var tk = setInterval(function () { BR.forEach(function (b) { b.tick(); }); }, 5000);
+    function mqttUp() { return BR.filter(function (b) { return b.st === 'open'; }).length; }
+    function ntfySub(topic) {
+      if (!ntfyBase || ntfySubs[topic]) return; var S = ntfySubs[topic] = { stop: false, ctl: null, since: String(Math.floor((OPT.since || Date.now() - 120000) / 1000)), ids: {}, fails: 0 };
+      var flat = topic.replace(/[^A-Za-z0-9_-]/g, '-');
+      (async function run() {
+        while (!S.stop && !closed) {
+          try { S.ctl = new AbortController(); var r = await fetch(ntfyBase + '/' + flat + '/json?since=' + encodeURIComponent(S.since), { signal: S.ctl.signal }); if (!r.ok) throw new Error('HTTP ' + r.status); S.fails = 0; NT.st = 'open'; emit();
+            var rd = r.body && r.body.getReader ? r.body.getReader() : null, dc = new TextDecoder(), buf = '';
+            var handle = function (line) { line = line && line.trim(); if (!line) return; var j; try { j = JSON.parse(line); } catch (e) { return; } if (j.event !== 'message' || !j.message || S.ids[j.id]) return; S.ids[j.id] = 1; if (j.time) S.since = String(j.time); kit.dec(j.message).then(function (o) { deliver(topic, o, { via: 'ntfy' }); }, function () { }); };
+            if (rd) { while (!S.stop) { var x = await rd.read(); if (x.done) break; buf += dc.decode(x.value, { stream: true }); var p = buf.split('\n'); buf = p.pop(); p.forEach(handle); } } else { (await r.text()).split('\n').forEach(handle); }
+          } catch (e) { if (S.stop || closed) return; S.fails++; NT.st = 'err'; NT.err = e.message; emit(); }
+          if (!S.stop) await new Promise(function (r) { setTimeout(r, Math.min(20000, 1500 * (S.fails + 1))); });
+        }
+      })();
+    }
+    async function ntfyPub(topic, body) { if (!ntfyBase) throw new Error('لا يوجد مسار احتياطي'); if (body.length > 3900) throw new Error('الرسالة أكبر من حد المسار الاحتياطي'); var r = await fetch(ntfyBase + '/' + topic.replace(/[^A-Za-z0-9_-]/g, '-'), { method: 'POST', body: body }); if (!r.ok) throw new Error('HTTP ' + r.status); return true; }
+    async function pub(topic, obj, o) {
+      o = o || {}; if (closed) throw new Error('الناقل مغلق'); obj._u = obj._u || rid();
+      var body = await kit.enc(obj), sent = 0; BR.forEach(function (b) { if (b.pub(pref + topic, body, !!o.retain)) sent++; });
+      if (o.retain) return sent > 0;
+      if (ntfyBase && (ntfyMode === 'always' || (!sent && ntfyMode !== 'off')) && body.length <= 3900) { try { await ntfyPub(pref + topic, body); sent++; } catch (e) { } }
+      if (!sent) throw new Error('لا يوجد مسار اتصال متاح الآن'); return true;
+    }
+    function sub(topic, fn) { var full = pref + topic; (subs[full] = subs[full] || []).push(fn); if (subs[full].length === 1) BR.forEach(function (b) { b.sub(full); }); if (ntfyBase && ntfyMode !== 'off') ntfySub(full); return function () { subs[full] = (subs[full] || []).filter(function (x) { return x !== fn; }); }; }
+    function status() { var up = mqttUp(); return { mqtt: BR.map(function (b) { return { name: b.name, st: b.st, err: b.err }; }), up: up, ntfy: NT.st, live: up > 0 || NT.st === 'open' }; }
+    function close() { closed = true; clearInterval(tk); BR.forEach(function (b) { b.close(); }); Object.keys(ntfySubs).forEach(function (k) { var s = ntfySubs[k]; s.stop = true; try { s.ctl && s.ctl.abort(); } catch (e) { } }); }
+    return { pub: pub, sub: sub, status: status, onStatus: function (f) { listeners.push(f); }, close: close, clearRetained: function (t) { BR.forEach(function (b) { if (b.st === 'open') b.pub(pref + t, '', true); }); } };
+  }
+
+(function () {
+  'use strict';
+  var DEFBR = ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt'];
+  function $(s) { return document.querySelector(s); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { } return null; }
+  var C = window.__SV_CFG || null;
+  if (!C) { try { var hp = String(location.hash || '').replace(/^#/, '').split('~'); if (hp[1] === 'sv' && hp[2] && hp[3]) { C = { t: hp[2], k: hp[3], c: hp[4] || '', a: hp[5] || 'fac' }; hp.slice(6).forEach(function (x) { if (x.indexOf('b:') === 0) C.br = decodeURIComponent(x.slice(2)).split(',').filter(Boolean); }); } } catch (e) { } }
+  var app = $('#app'), foot = $('#foot');
+  if (!C || !C.t || !C.k) { app.innerHTML = '<div class="card big"><div class="em">🔗</div><h2>الرابط غير مكتمل</h2><p class="mut">افتح الاستبانة من الرابط أو رمز QR الذي وصلك من مركز البحوث والدراسات الاستشارية.</p></div>'; return; }
+  if (!(window.crypto && crypto.subtle)) { app.innerHTML = '<div class="card big"><div class="em">🔒</div><h2>المتصفح لا يدعم الاتصال الآمن</h2><p class="mut">افتح الرابط في Chrome أو Edge أو Safari حديث.</p></div>'; return; }
+  var GENL = !C.c || C.c === '*'; var KEY = 'svp_' + C.t + '_' + C.c + '_' + C.a, DKEY = 'svd_' + C.t, QKEY = 'svq_' + C.t;
+  var DEF = null, ST = { step: 0, ans: {}, tx: {}, demo: {}, dept: '', t0: 0 }, DONE = ls(KEY + '_done'), LIVE = false, startedAt = 0;
+  try { var sv = JSON.parse(ls(KEY) || 'null'); if (sv && sv.ans) { ST.ans = sv.ans; ST.tx = sv.tx || {}; ST.demo = sv.demo || {}; ST.step = sv.step || 0; ST.dept = sv.dept || ''; startedAt = sv.t0 || 0; } } catch (e) { }
+  try { DEF = C.def || JSON.parse(ls(DKEY) || 'null'); } catch (e) { }
+  function draft() { if (!startedAt) startedAt = Date.now(); ls(KEY, JSON.stringify({ dept: ST.dept, ans: ST.ans, tx: ST.tx, demo: ST.demo, step: ST.step, t0: startedAt })); }
+  var kit = makeKit(C.k), bus = makeBus({ brokers: C.br && C.br.length ? C.br : (window.__RASC_DEF_BR || DEFBR), ntfy: '', ntfyMode: 'off', prefix: 'rascsv/' }, kit);
+  bus.onStatus(function (s) { LIVE = !!s.live; var e = $('#net'); if (e) e.innerHTML = '<span class="dot' + (LIVE ? ' ok' : '') + '"></span><span>' + (LIVE ? 'متصل' : 'غير متصل — يُحفظ ردّك ويُرسل تلقائيًا') + '</span>'; if (LIVE) flush(); });
+  bus.sub(C.t + '/def', function (m) { if (!m || m.ty !== 'def') return; var first = !DEF; if (!DEF || (m.v || 0) >= (DEF.v || 0)) { DEF = m; ls(DKEY, JSON.stringify(m)); if (first || !ST.rendering) render(first); else render(false); } });
+  setTimeout(function () { if (!DEF) { app.innerHTML = '<div class="card big"><div class="em">📡</div><h2>تعذّر الوصول إلى الاستبانة الآن</h2><p class="mut">تأكّد من اتصال الإنترنت ثم أعد المحاولة. إن استمرت المشكلة فتواصل مع مركز البحوث.</p><button class="btn" onclick="location.reload()">إعادة المحاولة</button></div>'; } }, 14000);
+  function EC() { return GENL ? ST.dept : C.c; }
+  function deptList() { var L = (DEF && DEF.dl) || Object.keys((DEF && DEF.depts) || {}).map(function (c) { return { c: c, n: DEF.depts[c] }; }); return L; }
+  function inst() { return DEF && DEF.inst && DEF.inst[C.a]; }
+  function lvl(t) { return ({ fac: 'أعضاء هيئة التدريس', stu: 'الطلبة' })[t] || ''; }
+  function steps() { var I = inst(), S = [{ k: 'w' }]; if (!I) return S; if (GENL || (I.demo && I.demo.length)) S.push({ k: 'd' }); (I.sections || []).forEach(function (s, i) { S.push({ k: 's', i: i }); }); if ((I.open && I.open.length) || I.nps) S.push({ k: 'o' }); S.push({ k: 'r' }); return S; }
+  function head() { var W = (DEF && DEF.wave) || {}, d = (DEF && DEF.depts && DEF.depts[EC()]) || ''; $('#tt').textContent = (inst() && inst().title) || 'استبانة تقييم أنشطة البحث العلمي'; $('#ts').textContent = [d, lvl(C.a), W.name].filter(Boolean).join(' · '); document.title = $('#tt').textContent + (d ? ' — ' + d : ''); }
+  function isItem(q) { return q.ty !== 'tx'; }
+  function allItems() { var I = inst(), o = []; (I.sections || []).forEach(function (s) { (s.items || []).forEach(function (q) { o.push(q); }); }); return o; }
+  function answered() { var n = 0, t = 0; allItems().forEach(function (q) { t++; if (ST.ans[q.id] !== undefined) n++; }); return { n: n, t: t }; }
+  function setPB() { var S = steps(), p = Math.round(ST.step / Math.max(1, S.length - 1) * 100); $('#pb').style.width = p + '%'; }
+  function render(first) {
+    if (!DEF) return; head(); var W = DEF.wave || {}, I = inst();
+    if (!I) { app.innerHTML = '<div class="card big"><div class="em">🚫</div><h2>هذه الاستبانة غير متاحة لهذه الفئة</h2></div>'; foot.style.display = 'none'; return; }
+    if (DONE && !ST.redo) { app.innerHTML = thanks(DONE); foot.style.display = 'none'; $('#pb').style.width = '100%'; bindThanks(); return; }
+    var now = Date.now();
+    if (W.state === 'closed' || (W.closeAt && now > Date.parse(W.closeAt) + 864e5 - 1) || W.state === 'paused' || (W.openAt && now < Date.parse(W.openAt))) {
+      var m = W.state === 'paused' ? ['⏸️', 'الاستبانة متوقفة مؤقتًا', 'سيتم إعلامك عند استئنافها.'] : (W.openAt && now < Date.parse(W.openAt) && W.state !== 'closed') ? ['🗓️', 'لم تبدأ الاستبانة بعد', 'تفتح بتاريخ ' + new Date(W.openAt).toLocaleDateString('ar-SA')] : ['🔒', 'انتهت فترة الاستبانة', 'شكرًا لاهتمامك. أُغلق باب المشاركة.'];
+      app.innerHTML = '<div class="card big"><div class="em">' + m[0] + '</div><h2>' + m[1] + '</h2><p class="mut">' + m[2] + '</p>' + (W.msg ? '<p>' + esc(W.msg) + '</p>' : '') + '</div>'; foot.style.display = 'none'; return;
+    }
+    var S = steps(); if (ST.step >= S.length) ST.step = S.length - 1; var st = S[ST.step], h = '';
+    ST.rendering = 1; foot.style.display = '';
+    if (st.k === 'w') {
+      var n = allItems().length, mins = Math.max(3, Math.round(n * 0.18));
+      h = '<div class="card hero"><div class="chips"><span class="chip">' + esc((DEF.depts && DEF.depts[EC()]) || '') + '</span><span class="chip">' + esc(lvl(C.a)) + '</span>' + (W.year ? '<span class="chip">' + esc(W.year) + '</span>' : '') + '</div><h1>' + esc(I.title) + '</h1><p>' + esc(I.intro || '') + '</p><p class="mut">' + n + ' عبارة · نحو ' + mins + ' دقائق</p></div>' +
+        '<div class="card"><div class="pill"><i>🔒</i><div><b>مجهولة الهوية تمامًا.</b> لا نطلب اسمك ولا بريدك، ولا يُربط ردك بجهازك. تُحلَّل النتائج على مستوى الأقسام فقط.</div></div><div class="pill"><i>🎯</i><div>ردّك يحدد أولويات <b>التحسين</b> في بيئة البحث العلمي (الأجهزة، المكتبة، دعم النشر، الإشراف…). اختر ما يعكس تجربتك الفعلية.</div></div><div class="pill"><i>💾</i><div>تُحفظ إجاباتك تلقائيًا؛ يمكنك الإغلاق والعودة لإكمالها لاحقًا من نفس الجهاز.</div></div></div>';
+    } else if (st.k === 'd') {
+      h = '<div class="card"><div class="sh"><div class="sec-ic">👤</div><div><h2>نبذة سريعة</h2><div class="mut">' + (GENL ? 'اختيار القسم إلزامي، وبقية البيانات اختيارية' : 'اختيارية') + ' — تُستخدم لمقارنة الفئات دون كشف هويتك</div></div></div>';
+      if (GENL) { h += '<div class="q" data-q="__dept"><div class="qt">القسم الذي تنتمي إليه<span class="req">*</span></div><select id="dsel" style="width:100%;padding:13px;border:1.5px solid #cfdce5;border-radius:12px;font:inherit;font-size:15px;background:#fff"><option value="">— اختر القسم —</option>' + deptList().map(function (d) { return '<option value="' + esc(d.c) + '"' + (ST.dept === d.c ? ' selected' : '') + '>' + esc(d.n) + (d.col ? ' — ' + esc(d.col) : '') + '</option>'; }).join('') + '</select></div>'; }
+      (I.demo || []).forEach(function (d) { h += '<div class="q"><div class="qt">' + esc(d.t) + '</div><div class="opts">' + d.opts.map(function (o) { return '<button data-d="' + esc(d.id) + '" data-v="' + esc(o) + '" class="' + (ST.demo[d.id] === o ? 'on' : '') + '">' + esc(o) + '</button>'; }).join('') + '</div></div>'; });
+      h += '</div>';
+    } else if (st.k === 's') {
+      var sec = I.sections[st.i], idx = 0; I.sections.forEach(function (s2, j) { if (j < st.i) idx += (s2.items || []).length; });
+      h = '<div class="card"><div class="sh"><div class="sec-ic">' + esc(sec.ic || '📋') + '</div><div><h2>' + esc(sec.t) + '</h2><div class="mut">المحور ' + (st.i + 1) + ' من ' + I.sections.length + (sec.d ? ' — ' + esc(sec.d) : '') + '</div></div></div>';
+      (sec.items || []).forEach(function (q, j) { h += qHtml(q, idx + j + 1); });
+      h += '</div>';
+    } else if (st.k === 'o') {
+      h = '<div class="card"><div class="sh"><div class="sec-ic">💬</div><div><h2>رأيك بكلماتك</h2><div class="mut">اختيارية — لكنها الأكثر فائدة في بناء خطط التحسين</div></div></div>';
+      if (I.nps) h += '<div class="q" data-q="__nps"><div class="qt">' + esc(I.nps.t) + '</div><div class="nps">' + [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(function (v) { return '<button data-nps="' + v + '" class="' + (ST.ans.__nps === v ? 'on' : '') + '">' + v + '</button>'; }).join('') + '</div><div class="nl"><span>غير مرجّح إطلاقًا</span><span>مرجّح جدًا</span></div></div>';
+      (I.open || []).forEach(function (o) { h += '<div class="q"><div class="qt">' + esc(o.t) + '</div><textarea data-tx="' + esc(o.id) + '" maxlength="1200" placeholder="اكتب هنا…">' + esc(ST.tx[o.id] || '') + '</textarea></div>'; });
+      h += '<input class="hp" tabindex="-1" autocomplete="off" id="hp" aria-hidden="true"></div>';
+    } else {
+      var a = answered(), miss = missing();
+      h = '<div class="card"><div class="sh"><div class="sec-ic">✅</div><div><h2>المراجعة والإرسال</h2><div class="mut">تأكد من اكتمال الإجابات ثم أرسل</div></div></div><div class="sum"><div><b>' + a.n + '/' + a.t + '</b>عبارة مُجابة</div><div><b>' + I.sections.length + '</b>محاور</div><div><b>' + Object.keys(ST.tx).filter(function (k) { return ST.tx[k]; }).length + '</b>تعليق مكتوب</div></div>' +
+        (miss.length ? '<div class="pill" style="background:#fff5f4;border-color:#f3c6c1"><i>⚠️</i><div>توجد <b>' + miss.length + '</b> عبارة إلزامية بلا إجابة. <button class="btn g" style="padding:4px 12px;font-size:12px" id="gomiss">اذهب إليها</button></div></div>' : '<div class="pill"><i>🎉</i><div>اكتملت إجاباتك. شكرًا لوقتك!</div></div>') + '</div>';
+    }
+    app.innerHTML = h; setPB(); bind(); window.scrollTo({ top: 0, behavior: first ? 'auto' : 'smooth' });
+    var last = ST.step === S.length - 1; $('#bk').style.visibility = ST.step ? 'visible' : 'hidden'; $('#nx').textContent = last ? 'إرسال الاستبانة ✓' : ST.step === 0 ? 'ابدأ الآن' : 'التالي'; $('#nx').className = 'btn' + (last ? ' gold' : ''); var a2 = answered(); $('#fs').textContent = a2.n + ' / ' + a2.t + ' عبارة';
+  }
+  function qHtml(q, n) {
+    var v = ST.ans[q.id], h = '<div class="q" data-q="' + esc(q.id) + '"><div class="qt"><span class="n">' + n + '</span>' + esc(q.t) + (q.req ? '<span class="req">*</span>' : '') + '</div>';
+    if (q.ty === 'lk') { var L = ['غير موافق بشدة', 'غير موافق', 'محايد', 'موافق', 'موافق بشدة']; h += '<div class="lk">' + [1, 2, 3, 4, 5].map(function (i) { return '<button class="v' + i + (v === i ? ' on' : '') + '" data-v="' + i + '"><b>' + i + '</b>' + L[i - 1] + '</button>'; }).join('') + '</div><div class="na"><button data-v="0" class="' + (v === 0 ? 'on' : '') + '">لا ينطبق / لا أعلم</button></div>'; }
+    else if (q.ty === 'yn') h += '<div class="opts">' + [['1', 'نعم'], ['2', 'إلى حد ما'], ['0', 'لا']].map(function (o) { return '<button data-v="' + o[0] + '" class="' + (String(v) === o[0] ? 'on' : '') + '">' + o[1] + '</button>'; }).join('') + '</div>';
+    else if (q.ty === 'ch') h += '<div class="opts">' + (q.opts || []).map(function (o, i) { return '<button data-v="' + i + '" class="' + (v === i ? 'on' : '') + '">' + esc(o) + '</button>'; }).join('') + '</div>';
+    else if (q.ty === 'nps') h += '<div class="nps">' + [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(function (i) { return '<button data-v="' + i + '" class="' + (v === i ? 'on' : '') + '">' + i + '</button>'; }).join('') + '</div>';
+    return h + '</div>';
+  }
+  function bind() {
+    app.querySelectorAll('.q[data-q] [data-v]').forEach(function (b) { b.onclick = function () { var q = b.closest('.q'), id = q.getAttribute('data-q'), it = findItem(id), v = +b.getAttribute('data-v'); if (it && it.ty === 'yn') v = +b.getAttribute('data-v'); ST.ans[id] = v; draft(); q.classList.remove('err'); q.querySelectorAll('[data-v]').forEach(function (x) { x.classList.toggle('on', x === b); }); var a = answered(); $('#fs').textContent = a.n + ' / ' + a.t + ' عبارة'; }; });
+    var ds = $('#dsel'); if (ds) ds.onchange = function () { ST.dept = ds.value; draft(); ds.parentNode.classList.remove('err'); };
+    app.querySelectorAll('[data-d]').forEach(function (b) { b.onclick = function () { var id = b.getAttribute('data-d'), v = b.getAttribute('data-v'); ST.demo[id] = ST.demo[id] === v ? undefined : v; if (ST.demo[id] === undefined) delete ST.demo[id]; draft(); b.parentNode.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', ST.demo[id] === x.getAttribute('data-v')); }); }; });
+    app.querySelectorAll('[data-nps]').forEach(function (b) { b.onclick = function () { ST.ans.__nps = +b.getAttribute('data-nps'); draft(); b.parentNode.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); }); }; });
+    app.querySelectorAll('[data-tx]').forEach(function (t) { t.oninput = function () { ST.tx[t.getAttribute('data-tx')] = t.value.slice(0, 1200); draft(); }; });
+    var g = $('#gomiss'); if (g) g.onclick = function () { var m = missing()[0]; if (m) { ST.step = m.step; draft(); render(); setTimeout(function () { var el = app.querySelector('.q[data-q="' + m.id + '"]'); if (el) { el.classList.add('err'); el.scrollIntoView({ block: 'center' }); } }, 80); } };
+  }
+  function findItem(id) { var f = null; allItems().forEach(function (q) { if (q.id === id) f = q; }); return f; }
+  function missing() { var I = inst(), S = steps(), o = []; (I.sections || []).forEach(function (s, i) { var step = 0; S.forEach(function (x, j) { if (x.k === 's' && x.i === i) step = j; }); (s.items || []).forEach(function (q) { if (q.req && ST.ans[q.id] === undefined) o.push({ id: q.id, step: step }); }); }); return o; }
+  function curMissing() { var S = steps(), st = S[ST.step]; if (!st || st.k !== 's') return []; var sec = inst().sections[st.i], o = []; (sec.items || []).forEach(function (q) { if (q.req && ST.ans[q.id] === undefined) o.push(q.id); }); return o; }
+  $('#bk').onclick = function () { if (ST.step > 0) { ST.step--; draft(); render(); } };
+  $('#nx').onclick = function () {
+    var S = steps(), st = S[ST.step];
+    if (st.k === 'd' && GENL && !ST.dept) { var qd = app.querySelector('[data-q="__dept"]'); if (qd) qd.classList.add('err'); toast('اختر القسم أولًا'); return; }
+    if (st.k === 's') { var m = curMissing(); if (m.length) { m.forEach(function (id) { var el = app.querySelector('.q[data-q="' + id + '"]'); if (el) el.classList.add('err'); }); var el0 = app.querySelector('.q.err'); if (el0) el0.scrollIntoView({ behavior: 'smooth', block: 'center' }); toast('أجب عن العبارات المعلَّمة بـ * قبل المتابعة'); return; } }
+    if (ST.step < S.length - 1) { ST.step++; draft(); render(); return; }
+    if (GENL && !ST.dept) { toast('اختر القسم'); ST.step = steps().findIndex(function (x) { return x.k === 'd'; }); render(); return; }
+    var mm = missing(); if (mm.length) { toast('توجد عبارات إلزامية بلا إجابة'); return; } submit();
+  };
+  function toast(m) { var t = document.createElement('div'); t.className = 'toast'; t.textContent = m; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 2600); }
+  function rid() { var a = new Uint8Array(6); crypto.getRandomValues(a); return Array.prototype.map.call(a, function (x) { return ('0' + x.toString(16)).slice(-2); }).join(''); }
+  function readQ() { try { return JSON.parse(ls(QKEY) || '[]'); } catch (e) { return []; } }
+  var sending = false;
+  async function send(r) { var topic = C.t + '/r/' + r.a + '/' + r.d + '/' + r.rid; await bus.pub(topic, r, { retain: true }).then(function (ok) { if (!ok) throw new Error('offline'); }); return true; }
+  async function flush() { if (sending) return; sending = true; try { var Q = readQ(), keep = []; for (var i = 0; i < Q.length; i++) { try { await send(Q[i]); } catch (e) { keep.push(Q[i]); } } ls(QKEY, JSON.stringify(keep)); var el = $('#qs'); if (el) el.textContent = keep.length ? '⏳ بانتظار الإرسال…' : '✓ وصل ردّك إلى المركز'; } finally { sending = false; } }
+  setInterval(function () { if (LIVE && readQ().length) flush(); }, 6000);
+  async function submit() {
+    var hp = $('#hp'); var I = inst(), W = DEF.wave || {}, ans = {}, tx = {};
+    allItems().forEach(function (q) { if (ST.ans[q.id] !== undefined) ans[q.id] = ST.ans[q.id]; });
+    if (ST.ans.__nps !== undefined) ans.__nps = ST.ans.__nps;
+    Object.keys(ST.tx).forEach(function (k) { var v = String(ST.tx[k] || '').trim(); if (v) tx[k] = v; });
+    var r = { ty: 'r', w: C.t, rid: rid(), d: EC(), a: C.a, v: DEF.v || 0, wv: W.dv || 0, ts: Date.now(), dur: Math.round((Date.now() - (startedAt || Date.now())) / 1000), ans: ans, tx: tx, demo: ST.demo, ua: /Mobi|Android|iPhone/i.test(navigator.userAgent) ? 'm' : 'd', hp: hp && hp.value ? 1 : 0 };
+    var Q = readQ(); Q.push(r); ls(QKEY, JSON.stringify(Q));
+    DONE = r.rid.toUpperCase().replace(/(.{4})(?=.)/g, '$1-'); ls(KEY + '_done', DONE); ls(KEY, null); ST = { step: 0, ans: {}, tx: {}, demo: {}, dept: '', t0: 0 }; startedAt = 0;
+    app.innerHTML = thanks(DONE); foot.style.display = 'none'; $('#pb').style.width = '100%'; bindThanks(); window.scrollTo(0, 0);
+    flush();
+  }
+  function thanks(code) { return '<div class="card big"><div class="em">🎉</div><h1>شكرًا لمشاركتك!</h1><p>أُرسل ردّك بسرّية تامة إلى مركز البحوث والدراسات الاستشارية، وسيُسهم في تحسين بيئة البحث العلمي.</p><div class="code">' + esc(code) + '</div><p class="mut">رمز استلام عشوائي لا يدل على هويتك.</p><p class="mut" id="qs">⏳ جارٍ الإرسال…</p><p style="margin-top:18px"><button class="btn g" id="again" style="padding:8px 14px;font-size:12.5px">هذا جهاز مشترك؟ إجابة جديدة</button></p></div>'; }
+  function bindThanks() { var b = $('#again'); if (b) b.onclick = function () { if (!confirm('سيُسجَّل ردّ جديد منفصل. هل هذا شخص آخر يستخدم الجهاز؟')) return; DONE = null; ls(KEY + '_done', null); ST.redo = 1; ST.step = 0; render(); }; setTimeout(function () { var q = readQ(); var el = $('#qs'); if (el && !q.length) el.textContent = '✓ وصل ردّك إلى المركز'; }, 1500); }
+  if (DEF) render(true);
+})();
+</script></body></html>

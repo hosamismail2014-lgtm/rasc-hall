@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#0a2a44">
+<title>بوابة المحكّمين — جوائز التميز البحثي</title>
+<style>
+:root{--n:#0a2a44;--t:#00728f;--t2:#19b6d6;--g:#b88d3a;--g2:#f0c96a;--b:#dbe5ec;--m:#5b7189;--bg:#eef3f7;--ok:#0f8a6a;--bad:#c0392b;--r:16px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0}
+body{font-family:Cairo,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:#16324a;min-height:100vh;line-height:1.8;background-image:radial-gradient(900px 420px at 100% -5%,#19b6d630,transparent),radial-gradient(700px 400px at -5% 105%,#b88d3a22,transparent)}
+button,input,select,textarea{font-family:inherit;font-size:14px}
+.top{position:sticky;top:0;z-index:30;background:linear-gradient(120deg,#06192b,#0a2a44 55%,#00566a);color:#fff;padding:10px 16px;box-shadow:0 8px 26px rgba(6,25,43,.35)}
+.top .row{display:flex;align-items:center;gap:12px;max-width:1280px;margin:0 auto;flex-wrap:wrap}.top b{font-size:15px;display:block;line-height:1.5}.top small{opacity:.8;font-size:11.5px;display:block}
+.net{font-size:11.5px;background:rgba(255,255,255,.14);border-radius:99px;padding:3px 12px;display:flex;gap:6px;align-items:center;white-space:nowrap}.dot{width:8px;height:8px;border-radius:50%;background:#e6a23c}.dot.ok{background:#3ddc97}
+.me{font-size:12px;background:rgba(255,255,255,.12);border-radius:99px;padding:3px 12px;cursor:pointer}
+.tabs{display:flex;gap:4px;max-width:1280px;margin:8px auto 0;overflow-x:auto}.tabs button{background:rgba(255,255,255,.1);border:0;color:#d6e7ee;padding:8px 16px;border-radius:12px 12px 0 0;cursor:pointer;font-weight:700;white-space:nowrap}.tabs button.on{background:#eef3f7;color:var(--n)}
+.wrap{max-width:1280px;margin:0 auto;padding:14px 14px 60px}
+.card{background:#fff;border:1px solid var(--b);border-radius:var(--r);padding:16px;margin-top:14px;box-shadow:0 8px 26px rgba(10,42,68,.06)}
+.card h3{margin:0 0 8px;font-size:16px;color:var(--n)}
+h1{font-size:22px;margin:0 0 6px;color:var(--n)}.mut{color:var(--m);font-size:12.5px}
+.btn{border:0;border-radius:12px;padding:9px 16px;font-weight:700;cursor:pointer;background:linear-gradient(120deg,var(--t),#0b8a9c);color:#fff;box-shadow:0 5px 14px rgba(0,114,143,.28)}.btn.g{background:linear-gradient(120deg,#b88d3a,#d7ae55);color:#2a220d;box-shadow:none}.btn.l{background:#e9f1f6;color:var(--n);box-shadow:none}.btn.d{background:#c0392b;box-shadow:none}.btn[disabled]{opacity:.5;cursor:not-allowed}
+.btn.s{padding:4px 10px;font-size:12px;border-radius:9px}
+.row2{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0}
+input.i,select.i,textarea.i{border:1.5px solid var(--b);border-radius:10px;padding:8px 10px;background:#fcfdfe;color:#16324a;outline:0}input.i:focus,select.i:focus,textarea.i:focus{border-color:var(--t2);box-shadow:0 0 0 3px #19b6d622}
+textarea.i{width:100%;resize:vertical}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:10px}.kpis div{background:#f3f8fb;border-radius:14px;padding:8px 12px;font-size:12px;color:var(--m)}.kpis b{display:block;font-size:20px;color:var(--n)}
+.wrapt{overflow-x:auto}table.t{border-collapse:collapse;width:100%;font-size:13px}table.t th{background:#0a2a44;color:#fff;padding:7px 8px;text-align:right;white-space:nowrap;position:sticky;top:0}table.t th.so{cursor:pointer}table.t td{border-bottom:1px solid var(--b);padding:7px 8px;vertical-align:top}table.t tr:hover td{background:#f6fbfd}.c{text-align:center}.s{font-size:12px;color:var(--m)}
+.tag{display:inline-block;border-radius:99px;padding:1px 10px;font-size:11.5px;font-weight:700;color:#fff;background:#7b8b99}.tag.ok{background:var(--ok)}.tag.dr{background:#d98a1a}.tag.no{background:#7b8b99}.tag.bad{background:var(--bad)}.tag.pend{background:#2a7fb0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}.kv{background:#f6fafc;border:1px solid var(--b);border-radius:10px;padding:6px 10px;font-size:12.5px}.kv span{display:block;color:var(--m);font-size:11px}
+table.f{border-collapse:collapse;width:100%;font-size:13px}table.f th{background:#0a2a44;color:#fff;padding:7px;text-align:right;position:sticky;top:46px;z-index:2}table.f td{border:1px solid var(--b);padding:8px;vertical-align:top}table.f tr.na td{opacity:.55}
+.rub{font-size:11.5px;color:var(--m);margin-top:3px}.gap{font-size:11.5px;color:#8a5a00;background:#fff6e0;border-radius:8px;padding:3px 8px;margin-top:4px}
+.sug{margin-top:6px;background:#eef9f4;border:1px solid #bfe6d4;border-radius:10px;padding:6px 9px;font-size:12px}.sug.warn{background:#fff8e6;border-color:#f0d98a}.sug button{margin-top:4px}
+.cf{display:inline-block;border-radius:99px;padding:0 8px;font-size:10.5px;font-weight:700;color:#fff;background:#2a7fb0}.cf.l{background:#c0392b}.cf.m{background:#d98a1a}.cf.h{background:#0f8a6a}
+.nt{font-size:11.5px;margin-top:4px}.nt div{padding:1px 0}.nt .warn{color:#8a5a00}.nt .info{color:#2a5c7a}.nt .bad{color:#a02020}.nt .good{color:#0f6e4d}
+.sum{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0;position:sticky;bottom:0;background:#fff;border:1px solid var(--b);border-radius:14px;padding:10px;box-shadow:0 -6px 20px rgba(10,42,68,.1);z-index:5}.sum div{flex:1;min-width:120px;font-size:12px;color:var(--m)}.sum b{display:block;font-size:19px;color:var(--n)}
+.hint{background:#f0f8f6;border:1px solid #cfe8e2;border-radius:12px;padding:8px 12px;font-size:12.5px;margin:8px 0}.alert{background:#fff4f2;border:1px solid #f3c0b8;color:#8a2b1c;border-radius:12px;padding:8px 12px;font-size:12.5px;margin:8px 0}
+.dev{background:#fff4e0;border:1px solid #f0cf8a;border-radius:8px;padding:3px 8px;font-size:11.5px;margin-top:4px}
+details.d{border:1px solid var(--b);border-radius:12px;margin:8px 0;background:#fbfdfe}details.d>summary{cursor:pointer;padding:8px 12px;font-weight:700;color:var(--n)}details.d>div{padding:4px 14px 12px}
+.bar{height:8px;border-radius:9px;background:#e4edf3;overflow:hidden;min-width:60px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--t),var(--t2))}
+.txt{white-space:pre-wrap;line-height:2;background:#fcfdfe;border:1px solid var(--b);border-radius:12px;padding:12px;max-height:520px;overflow:auto;font-size:13.5px}mark{background:#ffe27a;padding:0 2px;border-radius:3px}mark.cur{background:#ff9d3c}
+.chips span{display:inline-block;background:#e9f3f8;border-radius:99px;padding:1px 10px;margin:2px;font-size:12px}.chips span b{color:var(--t)}
+.gate{max-width:520px;margin:30px auto}.gate label{display:block;font-weight:700;font-size:12.5px;margin:10px 0 3px}.gate .i{width:100%}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#0a2a44;color:#fff;border-radius:12px;padding:9px 18px;font-size:13px;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:92vw}
+.ov{position:fixed;inset:0;background:rgba(6,25,43,.6);z-index:70;display:flex;align-items:center;justify-content:center;padding:14px}.ov .dlg{background:#fff;border-radius:18px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:18px}
+@media(max-width:700px){table.f th{top:0}.hide-m{display:none}}
+@media print{.top,.tabs,.noprint{display:none!important}.card{box-shadow:none}}
+</style><style id="jgcss"></style></head><body>
+<div class="top"><div class="row"><div style="flex:1;min-width:200px"><b id="tt">بوابة المحكّمين — جوائز التميز البحثي</b><small id="ts"></small></div><span class="me" id="me" style="display:none"></span><span class="net" id="net"><span class="dot"></span><span>جارٍ الاتصال…</span></span></div><div class="tabs" id="tabs" style="display:none"></div></div>
+<div class="wrap" id="app"><div class="card gate" style="text-align:center"><div style="font-size:54px">⚖️</div><h2>جارٍ تحميل الأعمال…</h2><p class="mut">يتم الاتصال بالخادم المشفّر واستلام ملفات التحكيم</p></div></div>
+<script>
+function makeKit(k) {
+    var te = new TextEncoder(), td = new TextDecoder(), KEY = null;
+    function b2u(buf) { var b = new Uint8Array(buf), s = ''; for (var i = 0; i < b.length; i++) s += String.fromCharCode(b[i]); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
+    function u2b(s) { s = String(s).replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; var r = atob(s), b = new Uint8Array(r.length); for (var i = 0; i < r.length; i++) b[i] = r.charCodeAt(i); return b; }
+    function key() { return KEY || (KEY = crypto.subtle.importKey('raw', u2b(k), 'AES-GCM', false, ['encrypt', 'decrypt'])); }
+    async function z(bytes) { if (typeof CompressionStream === 'undefined') return null; try { var cs = new CompressionStream('deflate-raw'), w = cs.writable.getWriter(); w.write(bytes); w.close(); return new Uint8Array(await new Response(cs.readable).arrayBuffer()); } catch (e) { return null; } }
+    async function uz(bytes) { var ds = new DecompressionStream('deflate-raw'), w = ds.writable.getWriter(); w.write(bytes); w.close(); return new Uint8Array(await new Response(ds.readable).arrayBuffer()); }
+    return {
+      b2u: b2u, u2b: u2b,
+      enc: async function (o) { var raw = te.encode(JSON.stringify(o)), zz = raw.length > 600 ? await z(raw) : null, body = zz && zz.length < raw.length ? zz : raw, flag = body === zz ? 1 : 0, iv = crypto.getRandomValues(new Uint8Array(12)), ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, await key(), body); var all = new Uint8Array(13 + ct.byteLength); all[0] = flag; all.set(iv, 1); all.set(new Uint8Array(ct), 13); return b2u(all); },
+      dec: async function (s) { var all = u2b(s), pt = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: all.slice(1, 13) }, await key(), all.slice(13))); if (all[0] === 1) pt = await uz(pt); return JSON.parse(td.decode(pt)); }
+    };
+  }
+function makeBus(OPT, kit) {
+    OPT = OPT || {};
+    var brokers = (OPT.brokers || []).filter(function (u) { return /^wss?:\/\//i.test(String(u || '')); }).slice(0, 5);
+    var ntfyBase = String(OPT.ntfy || '').replace(/\/+$/, ''), ntfyMode = OPT.ntfyMode || 'fallback', pref = OPT.prefix || 'rascev/';
+    var te = new TextEncoder(), td = new TextDecoder();
+    var subs = {}, seen = {}, seenQ = [], listeners = [], closed = false, ntfySubs = {}, NT = { st: ntfyBase ? 'wait' : 'off', err: '' };
+    function rid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 9); }
+    function emit() { var s = status(); listeners.slice().forEach(function (f) { try { f(s); } catch (e) { } }); }
+    function mark(u) { if (!u) return false; if (seen[u]) return true; seen[u] = 1; seenQ.push(u); if (seenQ.length > 4000) delete seen[seenQ.shift()]; return false; }
+    function deliver(topic, obj, meta) { if (!obj || typeof obj !== 'object') return; if (mark(obj._u)) return; var L = (subs[topic] || []).slice(); Object.keys(subs).forEach(function (p) { if (/\/#$/.test(p) && topic.indexOf(p.slice(0, -1)) === 0) L = L.concat(subs[p]); }); if (!L.length) return; meta = Object.assign({ topic: topic }, meta || {}); L.forEach(function (f) { try { f(obj, meta || {}); } catch (e) { try { console.warn('[bus]', e); } catch (x) { } } }); }
+    function str(s) { var b = te.encode(s), o = new Uint8Array(2 + b.length); o[0] = b.length >> 8; o[1] = b.length & 255; o.set(b, 2); return o; }
+    function rlen(n) { var o = []; do { var d = n % 128; n = Math.floor(n / 128); if (n > 0) d |= 128; o.push(d); } while (n > 0); return o; }
+    function pkt(h, parts) { var len = parts.reduce(function (s, p) { return s + p.length; }, 0), L = rlen(len), o = new Uint8Array(1 + L.length + len), i = 0; o[i++] = h; L.forEach(function (x) { o[i++] = x; }); parts.forEach(function (p) { o.set(p, i); i += p.length; }); return o; }
+    function Broker(url) {
+      var B = { url: url, st: 'wait', ws: null, buf: new Uint8Array(0), pid: 1, tries: 0, last: 0, ping: 0, rt: 0, ok: 0, err: '' };
+      B.name = (String(url).match(/^wss?:\/\/([^/:]+)/i) || [0, url])[1];
+      function send(u8) { try { if (B.ws && B.ws.readyState === 1) { B.ws.send(u8); return true; } } catch (e) { } return false; }
+      function subOne(t) { var id = (B.pid = (B.pid % 65000) + 1); send(pkt(0x82, [new Uint8Array([id >> 8, id & 255]), str(t), new Uint8Array([0])])); }
+      B.sub = function (t) { if (B.st === 'open') subOne(t); };
+      B.pub = function (t, payload, retain) { if (B.st !== 'open') return false; return send(pkt(0x30 | (retain ? 1 : 0), [str(t), te.encode(payload)])); };
+      function onPkt(type, flags, body) {
+        if (type === 2) { if (body[1] === 0) { B.st = 'open'; B.tries = 0; B.ok = Date.now(); B.err = ''; Object.keys(subs).forEach(subOne); emit(); } else { B.err = 'رفض الخادم'; try { B.ws.close(); } catch (e) { } } return; }
+        if (type === 3) { var tl = (body[0] << 8) | body[1], topic = td.decode(body.slice(2, 2 + tl)), off = 2 + tl; if (((flags >> 1) & 3) > 0) off += 2; var pl = td.decode(body.slice(off)); if (!pl) return; kit.dec(pl).then(function (o) { deliver(topic, o, { via: 'mqtt', b: B.name, retained: !!(flags & 1) }); }, function () { }); }
+      }
+      function feed(u8) { var a = new Uint8Array(B.buf.length + u8.length); a.set(B.buf); a.set(u8, B.buf.length); B.buf = a; while (B.buf.length >= 2) { var mul = 1, len = 0, i = 1, d; do { if (i >= B.buf.length) return; d = B.buf[i++]; len += (d & 127) * mul; mul *= 128; } while (d & 128 && i < 5); if (B.buf.length < i + len) return; var h = B.buf[0]; onPkt(h >> 4, h & 15, B.buf.slice(i, i + len)); B.buf = B.buf.slice(i + len); } }
+      B.connect = function () {
+        if (closed) return; clearTimeout(B.rt); B.st = 'wait'; B.buf = new Uint8Array(0); var ws;
+        try { ws = new WebSocket(url, ['mqtt']); } catch (e) { B.err = e.message; return retry(); }
+        B.ws = ws; ws.binaryType = 'arraybuffer';
+        var to = setTimeout(function () { if (B.st !== 'open') { B.err = 'انتهت المهلة'; try { ws.close(); } catch (e) { } } }, 9000);
+        ws.onopen = function () { var cid = 'rev' + Math.random().toString(36).slice(2, 12); send(pkt(0x10, [new Uint8Array([0, 4, 77, 81, 84, 84, 4, 2, 0, 40]), str(cid)])); };
+        ws.onmessage = function (ev) { B.last = Date.now(); if (ev.data instanceof ArrayBuffer) feed(new Uint8Array(ev.data)); };
+        ws.onerror = function () { B.err = B.err || 'تعذّر الاتصال'; };
+        ws.onclose = function () { clearTimeout(to); var was = B.st === 'open'; B.st = closed ? 'off' : 'err'; if (B.ws === ws) B.ws = null; emit(); if (!closed) retry(was); };
+      };
+      function retry(was) { B.tries++; var ms = was ? 800 : Math.min(20000, 1200 * Math.pow(1.6, Math.min(B.tries, 8))); B.rt = setTimeout(B.connect, ms); }
+      B.tick = function () { if (B.st !== 'open') return; var now = Date.now(); if (now - B.ping > 20000) { B.ping = now; send(new Uint8Array([0xC0, 0])); } if (B.last && now - B.last > 65000) { try { B.ws.close(); } catch (e) { } } };
+      B.close = function () { clearTimeout(B.rt); try { send(new Uint8Array([0xE0, 0])); B.ws && B.ws.close(); } catch (e) { } B.st = 'off'; };
+      return B;
+    }
+    var BR = brokers.map(Broker); BR.forEach(function (b) { b.connect(); });
+    var tk = setInterval(function () { BR.forEach(function (b) { b.tick(); }); }, 5000);
+    function mqttUp() { return BR.filter(function (b) { return b.st === 'open'; }).length; }
+    function ntfySub(topic) {
+      if (!ntfyBase || ntfySubs[topic]) return; var S = ntfySubs[topic] = { stop: false, ctl: null, since: String(Math.floor((OPT.since || Date.now() - 120000) / 1000)), ids: {}, fails: 0 };
+      var flat = topic.replace(/[^A-Za-z0-9_-]/g, '-');
+      (async function run() {
+        while (!S.stop && !closed) {
+          try { S.ctl = new AbortController(); var r = await fetch(ntfyBase + '/' + flat + '/json?since=' + encodeURIComponent(S.since), { signal: S.ctl.signal }); if (!r.ok) throw new Error('HTTP ' + r.status); S.fails = 0; NT.st = 'open'; emit();
+            var rd = r.body && r.body.getReader ? r.body.getReader() : null, dc = new TextDecoder(), buf = '';
+            var handle = function (line) { line = line && line.trim(); if (!line) return; var j; try { j = JSON.parse(line); } catch (e) { return; } if (j.event !== 'message' || !j.message || S.ids[j.id]) return; S.ids[j.id] = 1; if (j.time) S.since = String(j.time); kit.dec(j.message).then(function (o) { deliver(topic, o, { via: 'ntfy' }); }, function () { }); };
+            if (rd) { while (!S.stop) { var x = await rd.read(); if (x.done) break; buf += dc.decode(x.value, { stream: true }); var p = buf.split('\n'); buf = p.pop(); p.forEach(handle); } } else { (await r.text()).split('\n').forEach(handle); }
+          } catch (e) { if (S.stop || closed) return; S.fails++; NT.st = 'err'; NT.err = e.message; emit(); }
+          if (!S.stop) await new Promise(function (r) { setTimeout(r, Math.min(20000, 1500 * (S.fails + 1))); });
+        }
+      })();
+    }
+    async function ntfyPub(topic, body) { if (!ntfyBase) throw new Error('لا يوجد مسار احتياطي'); if (body.length > 3900) throw new Error('الرسالة أكبر من حد المسار الاحتياطي'); var r = await fetch(ntfyBase + '/' + topic.replace(/[^A-Za-z0-9_-]/g, '-'), { method: 'POST', body: body }); if (!r.ok) throw new Error('HTTP ' + r.status); return true; }
+    async function pub(topic, obj, o) {
+      o = o || {}; if (closed) throw new Error('الناقل مغلق'); obj._u = obj._u || rid();
+      var body = await kit.enc(obj), sent = 0; BR.forEach(function (b) { if (b.pub(pref + topic, body, !!o.retain)) sent++; });
+      if (o.retain) return sent > 0;
+      if (ntfyBase && (ntfyMode === 'always' || (!sent && ntfyMode !== 'off')) && body.length <= 3900) { try { await ntfyPub(pref + topic, body); sent++; } catch (e) { } }
+      if (!sent) throw new Error('لا يوجد مسار اتصال متاح الآن'); return true;
+    }
+    function sub(topic, fn) { var full = pref + topic; (subs[full] = subs[full] || []).push(fn); if (subs[full].length === 1) BR.forEach(function (b) { b.sub(full); }); if (ntfyBase && ntfyMode !== 'off') ntfySub(full); return function () { subs[full] = (subs[full] || []).filter(function (x) { return x !== fn; }); }; }
+    function status() { var up = mqttUp(); return { mqtt: BR.map(function (b) { return { name: b.name, st: b.st, err: b.err }; }), up: up, ntfy: NT.st, live: up > 0 || NT.st === 'open' }; }
+    function close() { closed = true; clearInterval(tk); BR.forEach(function (b) { b.close(); }); Object.keys(ntfySubs).forEach(function (k) { var s = ntfySubs[k]; s.stop = true; try { s.ctl && s.ctl.abort(); } catch (e) { } }); }
+    return { pub: pub, sub: sub, status: status, onStatus: function (f) { listeners.push(f); }, close: close, clearRetained: function (t) { BR.forEach(function (b) { if (b.st === 'open') b.pub(pref + t, '', true); }); } };
+  }
+var JG_CSS = ".jg{font-family:Cairo,\"Segoe UI\",Tahoma,Arial,sans-serif;line-height:1.95;color:#16324a;font-size:14px}.jg h2{font-size:18px;color:#0a2a44;border-right:5px solid #b88d3a;padding-right:10px;margin:22px 0 8px}.jg h3{font-size:15px;color:#00566a;margin:14px 0 4px}.jg ol,.jg ul{margin:6px 0;padding-right:22px}.jg li{margin:3px 0}.jg table{border-collapse:collapse;width:100%;margin:8px 0;font-size:13px}.jg th{background:#0a2a44;color:#fff;padding:6px 8px;text-align:right}.jg td{border:1px solid #dbe5ec;padding:6px 8px;vertical-align:top}.jg .box{background:#f0f8f6;border:1px solid #cfe8e2;border-radius:12px;padding:10px 14px;margin:10px 0}.jg .warn{background:#fff8e6;border:1px solid #f0d98a;border-radius:12px;padding:10px 14px;margin:10px 0}.jg .st{display:inline-block;background:#0a2a44;color:#f0c96a;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:800;font-size:12px;margin-left:6px}.jg .n{text-align:center;font-weight:700}.jg small{color:#5b7189}";
+function jgEsc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function jdGuide(D) {
+  var A = D.award || {}, S = D.set || {}, e = jgEsc, cr = A.criteria || [], thr = D.thr, bands = A.bands;
+  var bandTxt = bands ? bands.map(function (b, i) { return e(b[1]) + (b[0] >= 0 ? ' (' + b[0] + '–' + (i ? bands[i - 1][0] - 1 : A.total) + ')' : ' (أقل من ' + bands[i - 1][0] + ')'); }).join(' · ') : ('الدرجة النهائية من ' + A.total + ' — الاجتياز ' + thr + '% (= ' + Math.ceil(A.total * thr / 100) + ' درجة فأكثر)');
+  var scope = D.scopeDept && D.scopeDept !== '*' ? 'أعمال قسم «' + e(D.scopeDept) + '»' : 'أعمال جميع الأقسام الأكاديمية';
+  var h = '<div class="jg">';
+  h += '<h2>١) ما الذي يحمله هذا الرابط؟</h2><div class="box">هذا الرابط مخصَّص لتحكيم <b>' + e(A.name) + '</b> — الدورة <b>' + e(D.cycle) + '</b> — ' + scope + ' (<b>' + (D.nc || 0) + '</b> عملًا). يعرض لك كل عمل بالصورة نفسها المعتمدة في بوابة مركز البحوث والدراسات الاستشارية: بياناته، وتحليل نصوصه، وفحص النزاهة، والاقتراحات الآلية لكل معيار مع أدلتها، ونموذج التقييم الفردي. وتصل تقييماتك تلقائيًا إلى البوابة، فتُدرج في «نماذج التحكيم» ثم في الترتيب وقائمة الفائزين والتقارير.</div>';
+  h += '<ul><li><b>الأعمال:</b> قائمة بالأعمال المحالة إليك مع الفرز والتصفية والبحث في نصوصها.</li><li><b>التقييم:</b> نموذج المعايير والدرجات والملاحظات والتوصية لكل عمل.</li><li><b>أدوات النص:</b> قراءة النص المستخرج وتحليله واستخراج المراجع والأرقام والإحصاءات والعناوين.</li><li><b>تقييماتي:</b> متابعة ما أنجزته وحالة وصوله إلى البوابة وطباعته.</li></ul>';
+  h += '<h2>٢) قبل أن تبدأ</h2><ol><li>استخدم متصفحًا حديثًا (Chrome أو Edge أو Safari) واتصالًا بالإنترنت. يمكنك مواصلة التقييم دون اتصال؛ يُحفَظ عملك في جهازك ويُرسَل تلقائيًا عند عودة الاتصال.</li><li>أدخل <b>اسمك الكامل</b> كما تريده أن يظهر في تقرير التحكيم، وجهتك، و<b>قسمك الأكاديمي</b>.' + (S.coi !== false ? ' لضمان <b>عدم تعارض المصالح</b> لا يُتاح لك تقييم أعمال قسمك الأكاديمي.' : '') + '</li><li>يُنشأ لك <b>رمز محكّم</b> خاص (يظهر في «تقييماتي»). احتفظ به: يتيح لك استعادة تقييماتك على أي جهاز آخر بإدخاله في شاشة الدخول.</li><li>لا تشارك الرابط مع غيرك: كل محكّم يدخل باسمه ويُحسب تقييمه مستقلًا.</li></ol>';
+  h += '<h2>٣) خطوات التحكيم</h2><ol>' +
+    '<li><span class="st">1</span><b>اطّلع على قائمة الأعمال</b> من تبويب «الأعمال»، وصفِّها بالقسم والحالة، ورتّبها بما يناسبك (الاسم، القسم، حجم النص، نسبة التشابه، الدرجة المقترحة، حالتك).</li>' +
+    '<li><span class="st">2</span><b>افتح العمل</b> بزر «تقييم». تأكد من بياناته ومن استيفاء شروط الترشح (إن وُجدت).</li>' +
+    '<li><span class="st">3</span><b>راجع التحليل الآلي</b>: حجم النص، التشابه، المؤشر الآلي للكتابة، المراجع، بنية العمل (مقدمة، مشكلة، أهداف، منهج…) والقراءة التحليلية (المنهج، العينة، النتائج، التوثيق، القيمة والأثر).</li>' +
+    '<li><span class="st">4</span><b>اقرأ العمل نفسه</b> من تبويب «أدوات النص»: ابحث في النص، واستخرج المراجع والأرقام، وانظر العناوين، وانقل ما تحتاجه دليلًا إلى ملاحظات المعيار.</li>' +
+    '<li><span class="st">5</span><b>قيِّم كل معيار</b>: اختر مستوى التقييم من القائمة (تُوضَع الدرجة المقابلة)، أو اكتب درجة بين صفر والحد الأعلى. يعرض النموذج لكل معيار <b>اقتراحًا آليًا</b> مع أساسه ودرجة الثقة فيه؛ يمكنك اعتماده بزر «اعتمد» أو «تطبيق كل الاقتراحات الآلية»، وهو <b>استرشادي وغير ملزم</b>: القرار النهائي لك.</li>' +
+    '<li><span class="st">6</span><b>وثّق التقدير</b> في خانة «ملاحظات والأدلة». إذا اختلفت درجتك اختلافًا جوهريًا عن المقترح الآلي فاكتب مبرِّرًا؛ يطلب النموذج ذلك قبل الإرسال.</li>' +
+    '<li><span class="st">7</span><b>البنود التي لا تنطبق</b> تُعلَّم بـ«لا ينطبق» (حيث يتيحها المعيار) فتُستبعد درجتها من المقام وتُحتسب النسبة على المنطبق.</li>' +
+    '<li><span class="st">8</span><b>اختر التوصية</b> وأضف ملاحظاتك العامة، ثم اضغط «حفظ وإرسال إلى البوابة». يمكنك حفظ نموذج غير مكتمل كمسودة (لا يدخل المتوسط حتى يكتمل).</li>' +
+    '<li><span class="st">9</span><b>تأكد من الاستلام</b>: تظهر بجوار العمل حالة «استُلم في البوابة ✓». وإن عدّلت تقييمك لاحقًا فأعد إرساله وتُستبدل النسخة الأقدم (ما دامت نتائج الجائزة غير معتمدة).</li></ol>';
+  h += '<h2>٤) معايير ' + e(A.name) + ' ودرجاتها</h2><table><thead><tr><th>م</th><th>المعيار</th><th>المحددات</th><th>الدرجة</th><th>مستويات التقييم</th></tr></thead><tbody>' + cr.map(function (c, i) { return '<tr><td class="n">' + (i + 1) + '</td><td><b>' + e(c.t) + '</b></td><td>' + e(c.fd || c.d) + '</td><td class="n">' + c.m + '</td><td>' + (c.lv || []).map(function (l) { return e(l[0]) + ' (' + (l[1] === 'EXCLUDE' ? 'استبعاد' : l[1]) + ')'; }).join(' — ') + (c.na ? '<br><small>لا ينطبق: ' + e(c.na) + '</small>' : '') + '</td></tr>'; }).join('') + '<tr><td colspan="3"><b>الدرجة النهائية</b></td><td class="n">' + A.total + '</td><td></td></tr></tbody></table>';
+  h += '<div class="box"><b>التقدير والاجتياز:</b> ' + bandTxt + '<br><b>قاعدة الفوز:</b> ' + e(A.winRule || '') + '<br><b>عدد التقييمات المكتملة المطلوبة لكل عمل:</b> ' + (D.req || 1) + (D.req > 1 ? ' محكّمين على الأقل، ويُعتمد متوسط درجاتهم' : ' محكّم') + '<br><b>التوصيات المتاحة:</b> ' + (A.recs || []).map(e).join(' — ') + '</div>';
+  if (A.instructions && A.instructions.length) h += '<div class="box"><b>تعليمات خاصة بهذا الفرع:</b><ul>' + A.instructions.map(function (x) { return '<li>' + e(x) + '</li>'; }).join('') + '</ul></div>';
+  h += '<h2>٥) الضوابط والإجراءات</h2><ul><li><b>الاستقلال والسرية:</b> تعمل بمعزل عن بقية المحكّمين، ولا تُعرض عليك تقييماتهم، ولا تُفصح عن درجاتك لغير لجنة الجائزة.</li><li><b>الاستبعاد:</b> إن اشترط المعيار الاستبعاد لمخالفة جوهرية (كالانتحال) يُوجد في قائمة المستويات خيار «استبعاد»، ويستلزم توثيق السبب.</li><li><b>النزاهة العلمية:</b> الاقتراحات الآلية مؤشرات للمراجعة وليست حكمًا؛ تحقّق من أي نتيجة مؤثرة قبل الاعتماد عليها.</li>' + (S.coi !== false ? '<li><b>تعارض المصالح:</b> يُمنع تقييم أعمال قسمك، وترفض البوابة أي تقييم صادر عن محكّم من قسم العمل نفسه.</li>' : '') + '<li><b>الإغلاق والاعتماد:</b> يتوقف قبول التقييمات حين تُغلق اللجنة الرابط أو تعتمد نتائج الجائزة للدورة، فتظهر لك الرسالة بذلك' + (S.deadline ? '. آخر موعد لتسليم التقييمات: <b>' + e(S.deadline) + '</b>' : '') + '.</li><li><b>التسجيل:</b> يُوثَّق كل تقييم باسمك وتاريخه ورقم مراجعته في سجل البوابة.</li></ul>';
+  h += '<h2>٦) أدوات النص والتحليل</h2><ul><li><b>البحث في النص:</b> يعرض عدد مرات ورود العبارة وسياقها، ويمكن البحث في نصوص كل الأعمال من تبويب «الأعمال».</li><li><b>الكلمات المفتاحية:</b> الكلمات والعبارات الأكثر تكرارًا بعد استبعاد كلمات الوصل.</li><li><b>العناوين والبنية:</b> استخراج الفصول والعناوين الرئيسة للتنقل السريع.</li><li><b>المراجع:</b> قائمة المراجع المستخرجة، وعدد المراجع الحديثة، والمعرّفات الرقمية (DOI) والروابط.</li><li><b>الأرقام والإحصاءات:</b> مستويات الدلالة وحجوم العينات والنسب ومعاملات الثبات الواردة في النص.</li><li><b>الاقتباس إلى الملاحظات:</b> حدّد فقرة وانقلها إلى ملاحظات أي معيار لتكون دليلًا موثَّقًا.</li></ul>';
+  h += '<h2>٧) المزامنة وحل المشكلات</h2><table><thead><tr><th>الحالة</th><th>المعنى</th><th>ما تفعله</th></tr></thead><tbody><tr><td>متصل</td><td>الاتصال المشفّر قائم</td><td>لا شيء</td></tr><tr><td>غير متصل</td><td>لا إنترنت أو الخوادم غير متاحة</td><td>تابع العمل؛ يُرسل تلقائيًا عند عودة الاتصال</td></tr><tr><td>بانتظار البوابة</td><td>وصل تقييمك للخادم ولم تؤكده البوابة بعد</td><td>لا تعد التقييم؛ يظهر التأكيد حين تُفتح البوابة</td></tr><tr><td>استُلم ✓</td><td>سُجّل في «نماذج التحكيم»</td><td>انتهى الإرسال</td></tr><tr><td>رُفض ✗</td><td>يذكر السبب (إغلاق، اعتماد، تعارض مصالح…)</td><td>راجع اللجنة عند الحاجة</td></tr></tbody></table><div class="warn">إذا لم تظهر الأعمال خلال دقيقة: تأكد من الإنترنت ثم أعد تحميل الصفحة. وإن لم تظهر فتواصل مع مركز البحوث والدراسات الاستشارية ليُعاد نشر الأعمال من البوابة.</div>';
+  if (S.msg) h += '<div class="box"><b>رسالة اللجنة:</b> ' + e(S.msg) + '</div>';
+  return h + '</div>';
+}
+
+(function () {
+  'use strict';
+  var DEFBR = ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt'], EXC = 'EXCLUDE';
+  function $(s, e) { return (e || document).querySelector(s); }
+  function $$(s, e) { return [].slice.call((e || document).querySelectorAll(s)); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function nf(v, d) { v = +v || 0; d = d == null ? 2 : d; return (Math.round(v * Math.pow(10, d)) / Math.pow(10, d)).toLocaleString('ar-SA'); }
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  var C = window.__JD_CFG || null;
+  if (!C) { try { var hp = String(location.hash || '').replace(/^#/, '').split('~'); if (hp[1] === 'jd' && hp[2] && hp[3]) { C = { t: hp[2], k: hp[3] }; hp.slice(4).forEach(function (x) { if (x.indexOf('b:') === 0) C.br = decodeURIComponent(x.slice(2)).split(',').filter(Boolean); }); } } catch (e) { } }
+  var app = $('#app');
+  function LS(k, v) { try { var key = 'jd_' + (C ? C.t : '') + '_' + k; if (v === undefined) return localStorage.getItem(key); if (v === null) localStorage.removeItem(key); else localStorage.setItem(key, v); } catch (e) { } return null; }
+  function fatal(ic, h, p) { app.innerHTML = '<div class="card gate" style="text-align:center"><div style="font-size:54px">' + ic + '</div><h2>' + h + '</h2><p class="mut">' + p + '</p></div>'; }
+  if (!C || !C.t || !C.k) { fatal('🔗', 'الرابط غير مكتمل', 'افتح بوابة التحكيم من الرابط الذي وصلك من مركز البحوث والدراسات الاستشارية كاملًا.'); return; }
+  if (!(window.crypto && crypto.subtle)) { fatal('🔒', 'المتصفح لا يدعم الاتصال الآمن', 'افتح الرابط في Chrome أو Edge أو Safari حديث.'); return; }
+  var kit = makeKit(C.k), bus = makeBus({ brokers: C.br && C.br.length ? C.br : (window.__RASC_DEF_BR || DEFBR), ntfy: '', ntfyMode: 'off', prefix: 'rascjd/' }, kit);
+  var DEF = null, CD = {}, TXT = {}, EVS = {}, ACK = {}, ME = null, LIVE = false, CUR = null, DIRTY = false, SUBME = false;
+  var UI = { tab: 'works', cid: '', q: '', fq: false, dept: '', st: '', sort: 'n', dir: 1, tt: 'view', tcid: '', tfile: -1, tq: '', tqCur: 0 };
+  try { DEF = JSON.parse(LS('def') || 'null'); } catch (e) { } try { CD = JSON.parse(LS('cd') || '{}') || {}; } catch (e) { CD = {}; } try { EVS = JSON.parse(LS('evs') || '{}') || {}; } catch (e) { EVS = {}; } try { ME = JSON.parse(LS('me') || 'null'); } catch (e) { }
+  function persistCD() { try { LS('cd', JSON.stringify(CD)); } catch (e) { try { LS('cd', null); } catch (e2) { } } }
+  function persistEV() { LS('evs', JSON.stringify(EVS)); }
+  function toast(m) { var t = document.createElement('div'); t.className = 'toast'; t.textContent = m; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 3200); }
+  function rnd(n) { var a = new Uint8Array(n); crypto.getRandomValues(a); return [].map.call(a, function (x) { return ('0' + x.toString(16)).slice(-2); }).join(''); }
+  function normD(s) { return String(s || '').replace(/[ً-ٰٟـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/\s+/g, ' ').trim().toLowerCase(); }
+
+  /* ═ الاتصال والاستقبال ═ */
+  bus.onStatus(function (s) { var was = LIVE; LIVE = !!s.live; netUI(); if (LIVE && !was) { flush(); } });
+  function netUI() { var e = $('#net'); if (e) e.innerHTML = '<span class="dot' + (LIVE ? ' ok' : '') + '"></span><span>' + (LIVE ? 'متصل ومشفّر' : 'غير متصل — يُحفظ عملك ويُرسل تلقائيًا') + '</span>'; }
+  var RT = null; function soft(force) { clearTimeout(RT); RT = setTimeout(function () { if (!ME) { if (!$('#gN')) render(); return; } if (UI.tab === 'form' && DIRTY && !force) { var h = $('#upd'); if (h) h.style.display = ''; head(); return; } render(); }, 300); }
+  bus.sub(C.t + '/def', function (m) { if (!m || m.ty !== 'def') return; if (!DEF || (m.v || 0) >= (DEF.v || 0)) { DEF = m; LS('def', JSON.stringify(m)); head(); soft(); } });
+  bus.sub(C.t + '/c/#', function (m) {
+    if (!m || m.ty !== 'c' || !m.id) return; var o = CD[m.id]; if (o && (o.upd || 0) > (m.upd || 0)) return;
+    var changed = !o || o.hv !== m.hv; CD[m.id] = m; if (changed) { delete TXT[m.id]; } persistCD(); soft();
+  });
+  bus.sub(C.t + '/x/#', function (m) {
+    if (!m || m.ty !== 'x' || !m.cid) return; var T = TXT[m.cid]; if (!T || T.hv !== m.hv) { if (T && (T.hvn || 0) > (m.upd || 0)) return; T = TXT[m.cid] = { hv: m.hv, files: {} }; }
+    var f = T.files[m.fi] = T.files[m.fi] || { n: m.n, name: m.name, parts: {} }; f.parts[m.ci] = m.text; if (UI.tab === 'text' || UI.tab === 'works') textSoft();
+  });
+  var TS = null; function textSoft() { clearTimeout(TS); TS = setTimeout(function () { if (UI.tab === 'text' && !UI.tbusy) { var el = $('#tstat'); if (el) el.innerHTML = loadInfo(UI.tcid); } if (UI.tab === 'works') { var k = $('#ftinfo'); if (k) k.innerHTML = ftInfo(); } }, 500); }
+  function subMe() {
+    if (SUBME || !ME) return; SUBME = true;
+    bus.sub(C.t + '/a/' + ME.jid, function (m) { if (!m || m.ty !== 'a' || m.jid !== ME.jid) return; Object.keys(m.acks || {}).forEach(function (cid) { var a = m.acks[cid], o = ACK[cid]; if (!o || (a.rv || 0) >= (o.rv || 0)) ACK[cid] = a; }); soft(); });
+    bus.sub(C.t + '/e/' + ME.jid + '/#', function (m) { if (!m || m.ty !== 'ev' || m.jid !== ME.jid || !m.cid) return; var o = EVS[m.cid]; if (o && (o.rv || 0) >= (m.rv || 0)) return; var e = clone(m.ev || {}); e.rv = m.rv; e.ts = m.ts; e.sent = 'sent'; e.hv = m.hv; EVS[m.cid] = e; persistEV(); soft(); });
+  }
+  setTimeout(function () { if (!DEF) fatal('📡', 'تعذّر الوصول إلى ملفات التحكيم الآن', 'تأكّد من اتصال الإنترنت ثم أعد المحاولة. إن استمرت المشكلة فتواصل مع مركز البحوث ليُعاد نشر الأعمال من البوابة.<br><button class="btn" style="margin-top:12px" onclick="location.reload()">إعادة المحاولة</button>'); }, 20000);
+  /* ═ حالة الرابط ═ */
+  function linkState() { var s = (DEF && DEF.set && DEF.set.state) || 'open'; return s; }
+  function canEdit() { return linkState() === 'open'; }
+  function stateMsg() { var s = linkState(); return s === 'closed' ? 'أُغلق باب التحكيم عبر هذا الرابط — النماذج للعرض فقط.' : s === 'locked' ? 'اعتُمدت نتائج الجائزة لهذه الدورة — النماذج للعرض فقط.' : ''; }
+  function myCands() { if (!DEF) return []; var idx = {}; (DEF.cands || []).forEach(function (x, i) { idx[x.id] = i; }); return Object.keys(CD).filter(function (id) { return idx[id] != null; }).map(function (id) { return CD[id]; }).sort(function (a, b) { return idx[a.id] - idx[b.id]; }); }
+  function coiBlocked(c) { return !!(DEF && DEF.set && DEF.set.coi !== false && ME && ME.dept && ME.dept !== '-' && normD(ME.dept) === normD(c.dept)); }
+  /* ═ محرك الاحتساب (نسخة طبق الأصل من البوابة) ═ */
+  function isNA(c, cand, sc) { if (c.naWhen === 'authored') return !(cand && cand.workType === 'مترجم'); return !!(c.na && sc && sc.na); }
+  function gradeOf(A, scaled, pct) { if (!A.bands) return pct >= DEF.thr ? 'مستوفٍ لنسبة الاجتياز' : 'دون نسبة الاجتياز'; for (var i = 0; i < A.bands.length; i++) if (scaled >= A.bands[i][0]) return A.bands[i][1]; return A.bands[A.bands.length - 1][1]; }
+  function compute(cand, ev) {
+    var A = DEF.award, tot = 0, max = 0, filled = 0, need = 0, excluded = false;
+    A.criteria.forEach(function (c) {
+      var sc = (ev && ev.scores && ev.scores[c.id]) || {}; if (isNA(c, cand, sc)) return; need++; max += c.m;
+      if (sc.v === EXC) { excluded = true; filled++; return; }
+      if (sc.v !== undefined && sc.v !== '' && sc.v !== null && !isNaN(+sc.v)) { tot += Math.max(0, Math.min(c.m, +sc.v)); filled++; }
+    });
+    var pct = max ? tot / max * 100 : 0, scaled = pct / 100 * A.total, meets = A.winMode === 'thresholdPct' ? pct >= DEF.thr : scaled >= DEF.thr;
+    return { total: tot, max: max, pct: pct, scaled: scaled, complete: filled === need && need > 0, filled: filled, need: need, excluded: excluded, grade: gradeOf(A, scaled, pct), meets: meets };
+  }
+  function devOf(c, sc, sg) { return !!(sg && sg.v != null && sc && sc.v != null && sc.v !== '' && sc.v !== EXC && Math.abs(+sc.v - +sg.v) >= Math.max(2, c.m * 0.3)); }
+  function sugEval(cand) { var sc = {}; DEF.award.criteria.forEach(function (c) { var s = (cand.sug || {})[c.id]; if (s && s.v != null) sc[c.id] = { v: s.v }; }); return { scores: sc }; }
+  function myStatus(cid) { var e = EVS[cid]; if (!e) return 'no'; var c = CD[cid]; if (!c) return 'dr'; var r = compute(c, e); return r.complete ? (r.excluded ? 'ex' : 'ok') : 'dr'; }
+  function stLabel(s) { return { no: 'لم يبدأ', dr: 'مسودة', ok: 'مكتمل', ex: 'استبعاد' }[s]; }
+  function sendState(cid) { var e = EVS[cid]; if (!e) return ''; var a = ACK[cid]; if (a && (a.rv || 0) >= (e.rv || 0)) return a.ok ? '<span class="tag ok">استُلم في البوابة ✓</span>' : '<span class="tag bad" title="' + esc(a.why || '') + '">رُفض ✗ ' + esc(a.why || '') + '</span>'; if (e.sent === 'sent') return '<span class="tag pend">أُرسل — بانتظار البوابة</span>'; return '<span class="tag dr">لم يُرسل بعد</span>'; }
+  /* ═ الإرسال ═ */
+  async function sendEval(cid) {
+    var e = EVS[cid], cand = CD[cid]; if (!e || !cand || !DEF) return false;
+    var m = { ty: 'ev', jid: ME.jid, jn: ME.name, jd: ME.dept, jt: ME.title || '', cid: cid, aw: DEF.award.id, cy: DEF.cycle, rv: e.rv, ts: e.ts, hv: cand.hv, ev: { date: e.date, scores: e.scores, rec: e.rec || '', notes: e.notes || '' } };
+    var ok = false; try { ok = await bus.pub(C.t + '/e/' + ME.jid + '/' + cid, m, { retain: true }); } catch (er) { ok = false; }
+    e.sent = ok ? 'sent' : 'pend'; persistEV(); return ok;
+  }
+  async function flush() { if (!ME || !DEF) return; var n = 0; for (var cid in EVS) { if (EVS[cid].sent !== 'sent' && CD[cid]) { if (await sendEval(cid)) n++; } else if (EVS[cid].sent === 'sent' && !(ACK[cid] && (ACK[cid].rv || 0) >= (EVS[cid].rv || 0)) && LIVE) { /* إعادة نشر خفيفة لضمان وصول التقييم إن لم تؤكده البوابة */ } } if (n) { toast('أُرسل ' + n + ' تقييم(ات) محفوظة سابقًا'); soft(); } }
+  setInterval(function () { if (LIVE && ME) flush(); }, 25000);
+  /* ═ الرأس والتبويبات ═ */
+  var TABS = [['works', 'الأعمال'], ['form', 'التقييم'], ['text', 'أدوات النص والتحليل'], ['mine', 'تقييماتي'], ['guide', 'دليل التحكيم']];
+  function head() {
+    if (!DEF) return; var A = DEF.award; $('#tt').textContent = 'تحكيم ' + A.name; document.title = 'تحكيم ' + A.short + ' — ' + DEF.cycle;
+    $('#ts').textContent = [DEF.org || 'مركز البحوث والدراسات الاستشارية', 'الدورة ' + DEF.cycle, DEF.scopeDept && DEF.scopeDept !== '*' ? DEF.scopeDept : 'جميع الأقسام'].join(' · ');
+    var me = $('#me'); if (ME) { me.style.display = ''; me.textContent = '👤 ' + ME.name; me.title = 'تعديل بياناتي'; me.onclick = function () { gate(true); }; } else me.style.display = 'none';
+    var tb = $('#tabs'); if (ME) { tb.style.display = ''; tb.innerHTML = TABS.map(function (t) { return '<button data-tab="' + t[0] + '" class="' + (UI.tab === t[0] ? 'on' : '') + '">' + t[1] + '</button>'; }).join(''); tb.onclick = function (e) { var b = e.target.closest('[data-tab]'); if (b) go(b.dataset.tab); }; } else tb.style.display = 'none';
+    var g = $('#jgcss'); if (g && !g.textContent) g.textContent = JG_CSS;
+  }
+  function go(t, cid) { if (UI.tab === 'form' && DIRTY) saveLocal(); UI.tab = t; if (cid) { UI.cid = cid; if (t === 'form') { openCur(); } if (t === 'text') UI.tcid = cid; } if (t === 'form' && !UI.cid) { var l = myCands(); if (l.length) { UI.cid = l[0].id; openCur(); } } window.scrollTo(0, 0); render(); }
+  /* ═ بوابة الدخول ═ */
+  function gate(edit) {
+    var A = DEF.award, depts = DEF.depts || [], me = ME || {};
+    app.innerHTML = '<div class="card gate"><div style="text-align:center;font-size:48px">⚖️</div><h1 style="text-align:center">' + (edit ? 'بيانات المحكّم' : 'أهلًا بك في بوابة التحكيم') + '</h1><p class="mut" style="text-align:center">' + esc(A.name) + ' — الدورة ' + esc(DEF.cycle) + '</p>' +
+      '<label>الاسم الكامل *</label><input class="i" id="gN" value="' + esc(me.name || '') + '" placeholder="الاسم كما يظهر في تقرير التحكيم">' +
+      '<label>الصفة / الجهة</label><input class="i" id="gT" value="' + esc(me.title || '') + '" placeholder="مثال: أستاذ مشارك — كلية …">' +
+      '<label>القسم الأكاديمي (لمنع تعارض المصالح) *</label><select class="i" id="gD"><option value="">— اختر —</option>' + depts.map(function (d) { return '<option' + (me.dept === d ? ' selected' : '') + '>' + esc(d) + '</option>'; }).join('') + '<option value="-"' + (me.dept === '-' ? ' selected' : '') + '>جهة خارجية / لا أنتمي لقسم أكاديمي بالكلية</option></select>' +
+      (edit ? '' : '<label>لدي رمز محكّم سابق (اختياري — لاستعادة تقييماتي على هذا الجهاز)</label><input class="i" id="gJ" dir="ltr" placeholder="رمز من 12 خانة">') +
+      '<div class="hint">بالدخول تقر بأنك ستقيّم الأعمال باستقلال وسرية، وأن تقييمك يُسجَّل باسمك في سجل البوابة. اقرأ «دليل التحكيم» قبل البدء.</div>' +
+      '<div class="row2"><button class="btn" id="gGo">' + (edit ? 'حفظ' : 'دخول والبدء') + '</button>' + (edit ? '<button class="btn l" id="gX">إلغاء</button>' : '') + '</div><div id="gE" class="alert" style="display:none"></div></div>';
+    $('#gX') && ($('#gX').onclick = function () { render(); });
+    $('#gGo').onclick = function () {
+      var n = $('#gN').value.trim(), d = $('#gD').value, er = $('#gE'); er.style.display = 'none';
+      if (n.length < 3) { er.textContent = 'أدخل اسمك الكامل.'; er.style.display = ''; return; } if (!d) { er.textContent = 'اختر قسمك الأكاديمي (أو «جهة خارجية»).'; er.style.display = ''; return; }
+      var jid = me.jid, code = $('#gJ') && $('#gJ').value.trim().toLowerCase(); if (code) { if (!/^[a-f0-9]{12}$/.test(code)) { er.textContent = 'رمز المحكّم غير صحيح (12 خانة من الأرقام والحروف a-f).'; er.style.display = ''; return; } jid = code; }
+      if (!jid) jid = rnd(6);
+      var changedId = ME && ME.jid !== jid; ME = { jid: jid, name: n, title: $('#gT').value.trim(), dept: d }; LS('me', JSON.stringify(ME));
+      if (changedId) { EVS = {}; ACK = {}; persistEV(); SUBME = false; } subMe(); head(); UI.tab = UI.tab || 'works'; render();
+    };
+  }
+  /* ═ العرض الرئيس ═ */
+  function render() {
+    if (!DEF) return; head(); netUI();
+    if (!ME) { gate(false); return; }
+    subMe(); var bn = stateMsg();
+    var banner = bn ? '<div class="alert">' + esc(bn) + '</div>' : (DEF.set && DEF.set.deadline ? '<div class="hint">آخر موعد لتسليم التقييمات: <b>' + esc(DEF.set.deadline) + '</b></div>' : '');
+    var V = { works: vWorks, form: vForm, text: vText, mine: vMine, guide: vGuide }[UI.tab] || vWorks;
+    var sy = window.scrollY; app.innerHTML = banner + '<div id="view"></div>'; V($('#view')); window.scrollTo(0, sy);
+  }
+  /* ═ تبويب الأعمال ═ */
+  function ftInfo() { var l = myCands(), n = 0; l.forEach(function (c) { if (txtReady(c.id)) n++; }); return 'نصوص محمّلة: ' + n + ' من ' + l.length; }
+  function txtReady(cid) { var c = CD[cid], T = TXT[cid]; if (!c || !T || T.hv !== c.hv) return false; return (c.files || []).every(function (f) { var x = T.files[f.i]; return !f.nc || (x && Object.keys(x.parts).length >= f.nc); }); }
+  function rowInfo(c) {
+    var an = c.an || {}, ig = an.integ || {}, se = compute(c, sugEval(c)), st = myStatus(c.id), e = EVS[c.id], mr = e ? compute(c, e) : null;
+    return { c: c, n: 0, title: c.title || c.name || '', dept: c.dept || '', words: an.words || 0, sim: ig.sim == null ? -1 : ig.sim, integ: ig.integrity == null ? -1 : ig.integrity, sug: se.filled ? se.scaled : -1, sugCov: se.filled + '/' + se.need, st: st, my: mr && mr.complete && !mr.excluded ? mr.scaled : -1 };
+  }
+  function vWorks(b) {
+    var A = DEF.award, list = myCands(), depts = {}; list.forEach(function (c) { if (c.dept) depts[c.dept] = 1; });
+    var rows = list.map(rowInfo), done = rows.filter(function (r) { return r.st === 'ok' || r.st === 'ex'; }).length, dr = rows.filter(function (r) { return r.st === 'dr'; }).length;
+    var q = normD(UI.q), fts = {};
+    if (q && UI.fq) { var re = qre(UI.q); list.forEach(function (c) { var t = fullText(c.id); if (t) { var m = t.match(re); if (m) fts[c.id] = m.length; } }); }
+    rows = rows.filter(function (r) {
+      if (UI.dept && r.dept !== UI.dept) return false; if (UI.st && r.st !== UI.st) return false;
+      if (q) { var hay = normD([r.title, r.dept, r.c.name, (r.c.fields || []).map(function (f) { return f[1]; }).join(' ')].join(' ')); if (hay.indexOf(q) < 0 && !fts[r.c.id]) return false; } return true;
+    });
+    var k = UI.sort, d = UI.dir; rows.sort(function (a, z) { var x = a[k], y = z[k]; if (typeof x === 'string') return d * x.localeCompare(y, 'ar'); return d * (x - y); });
+    b.innerHTML = '<div class="card"><h1>' + esc(A.name) + '</h1><div class="mut">الأعمال المحالة إليك للتحكيم — فرز وتصفية وبحث. انقر «تقييم» لفتح نموذج العمل.</div><div class="kpis"><div><b>' + list.length + '</b>عملًا</div><div><b>' + done + '</b>أنجزتَ تقييمها</div><div><b>' + dr + '</b>مسودات</div><div><b>' + (list.length - done - dr) + '</b>متبقية</div><div><b>' + (DEF.req || 1) + '</b>تقييمات مطلوبة لكل عمل</div></div>' +
+      '<div class="row2"><input class="i" id="wq" placeholder="بحث في العناوين والباحثين' + (UI.fq ? ' والنصوص' : '') + '…" value="' + esc(UI.q) + '" style="flex:1;min-width:200px"><select class="i" id="wd"><option value="">كل الأقسام</option>' + Object.keys(depts).sort().map(function (d) { return '<option' + (UI.dept === d ? ' selected' : '') + '>' + esc(d) + '</option>'; }).join('') + '</select><select class="i" id="ws"><option value="">كل الحالات</option>' + ['no', 'dr', 'ok', 'ex'].map(function (s) { return '<option value="' + s + '"' + (UI.st === s ? ' selected' : '') + '>' + stLabel(s) + '</option>'; }).join('') + '</select><label class="s"><input type="checkbox" id="wf"' + (UI.fq ? ' checked' : '') + '> بحث في نصوص الأعمال <span id="ftinfo">' + ftInfo() + '</span></label></div>' +
+      '<div class="wrapt"><table class="t"><thead><tr><th>#</th><th class="so" data-s="title">العمل</th><th class="so" data-s="dept">القسم</th><th class="so c" data-s="words">الكلمات</th><th class="so c" data-s="sim">التشابه %</th><th class="so c" data-s="integ">النزاهة</th><th class="so c" data-s="sug">المقترح الآلي (' + A.total + ')</th><th class="so c" data-s="st">حالتي</th><th class="so c" data-s="my">درجتي</th><th></th></tr></thead><tbody>' +
+      (rows.length ? rows.map(function (r, i) {
+        var c = r.c, bl = coiBlocked(c);
+        return '<tr><td class="c">' + (i + 1) + '</td><td dir="auto"><b>' + esc(r.title) + '</b><div class="s">' + esc(c.name && c.name !== r.title ? c.name : '') + (fts[c.id] ? ' <span class="tag pend">' + fts[c.id] + ' تطابق</span>' : '') + '</div></td><td class="s">' + esc(r.dept || '—') + '</td><td class="c">' + (r.words ? r.words.toLocaleString('ar-SA') : '—') + '</td><td class="c">' + (r.sim >= 0 ? r.sim : '—') + '</td><td class="c">' + (r.integ >= 0 ? r.integ : '—') + '</td><td class="c">' + (r.sug >= 0 ? nf(r.sug) + '<div class="s">' + r.sugCov + ' بنود</div>' : '—') + '</td><td class="c"><span class="tag ' + (r.st === 'ok' ? 'ok' : r.st === 'dr' ? 'dr' : r.st === 'ex' ? 'bad' : 'no') + '">' + stLabel(r.st) + '</span><div>' + sendState(c.id) + '</div></td><td class="c">' + (r.my >= 0 ? '<b>' + nf(r.my) + '</b>' : '—') + '</td><td>' + (bl ? '<span class="tag bad" title="هذا العمل من قسمك الأكاديمي">تعارض مصالح</span>' : '<button class="btn s" data-open="' + c.id + '">' + (r.st === 'no' ? 'تقييم' : 'فتح') + '</button> <button class="btn s l" data-txt="' + c.id + '">النص</button>') + '</td></tr>';
+      }).join('') : '<tr><td colspan="10" class="c s" style="padding:24px">لا أعمال مطابقة. ' + (list.length ? '' : 'إن كنت قد دخلت للتو فانتظر استلام الأعمال من البوابة… (' + (DEF.nc || 0) + ' عملًا مُعلنًا — وصل ' + Object.keys(CD).length + ')') + '</td></tr>') + '</tbody></table></div></div>';
+    var wq = $('#wq', b); wq.oninput = function () { UI.q = wq.value; clearTimeout(wq._t); wq._t = setTimeout(function () { var p = wq.selectionStart; render(); var w = $('#wq'); if (w) { w.focus(); try { w.setSelectionRange(p, p); } catch (e) { } } }, 350); };
+    $('#wd', b).onchange = function (e) { UI.dept = e.target.value; render(); }; $('#ws', b).onchange = function (e) { UI.st = e.target.value; render(); }; $('#wf', b).onchange = function (e) { UI.fq = e.target.checked; render(); };
+    b.onclick = function (e) { var s = e.target.closest('[data-s]'); if (s) { var k2 = s.dataset.s; if (UI.sort === k2) UI.dir = -UI.dir; else { UI.sort = k2; UI.dir = 1; } render(); return; } var o = e.target.closest('[data-open]'); if (o) { go('form', o.dataset.open); return; } var t = e.target.closest('[data-txt]'); if (t) go('text', t.dataset.txt); };
+  }
+  /* ═ النصوص ═ */
+  function filesOf(cid) { var c = CD[cid], T = TXT[cid], out = []; if (!c || !T || T.hv !== c.hv) return out; (c.files || []).forEach(function (f) { var x = T.files[f.i]; if (!x) return; var parts = []; for (var i = 0; i < (x.n || 1); i++) { if (x.parts[i] == null) { parts = null; break; } parts.push(x.parts[i]); } out.push({ i: f.i, name: f.name || x.name || ('ملف ' + (f.i + 1)), link: f.link, text: parts ? parts.join('') : '', ready: !!parts, got: Object.keys(x.parts).length, n: x.n || 1 }); }); return out; }
+  function fullText(cid) { var fs = filesOf(cid); return fs.length ? fs.map(function (f) { return f.text; }).join('\n\n') : ''; }
+  function loadInfo(cid) { var c = CD[cid]; if (!c) return ''; var tot = 0, got = 0; (c.files || []).forEach(function (f) { tot += f.nc || 0; var x = TXT[cid] && TXT[cid].hv === c.hv && TXT[cid].files[f.i]; if (x) got += Math.min(f.nc, Object.keys(x.parts).length); }); if (!tot) return '<span class="s">لا نص مستخرج لهذا العمل (راجع «الملفات» في بياناته).</span>'; return got >= tot ? '<span class="s">✓ اكتمل تحميل النص (' + tot + ' جزء)</span>' : '<span class="s">⏳ يُحمَّل النص… ' + got + ' / ' + tot + '</span>'; }
+  function qre(q) {
+    var map = { 'ا': '[اأإآٱ]', 'أ': '[اأإآٱ]', 'إ': '[اأإآٱ]', 'آ': '[اأإآٱ]', 'ي': '[يى]', 'ى': '[يى]', 'ه': '[هة]', 'ة': '[هة]' }, M = '[\\u064B-\\u065F\\u0670\\u0640]*', terms = String(q || '').trim().split(/\s+/).filter(Boolean).slice(0, 8);
+    var pat = terms.map(function (t) { return t.replace(/[ً-ٰٟـ]/g, '').split('').map(function (ch) { return (map[ch] || ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')) + M; }).join(''); }).join('\\s+');
+    return new RegExp(pat || '(?!)', 'gi');
+  }
+  /* ═ نموذج التقييم ═ */
+  function openCur() { var cid = UI.cid, e = EVS[cid]; CUR = e ? clone(e) : { date: new Date().toISOString().slice(0, 10), scores: {}, rec: '', notes: '', rv: 0 }; CUR.scores = CUR.scores || {}; DIRTY = false; }
+  var SV = null; function saveLocal() { if (!CUR || !UI.cid || !DIRTY) return; var e = clone(CUR); var o = EVS[UI.cid]; e.rv = o ? o.rv : 0; e.ts = o ? o.ts : 0; e.sent = o && o.sent === 'pend' ? 'pend' : (o && o.sent === 'sent' && !DIRTY ? 'sent' : 'dirty'); e.hv = CD[UI.cid] && CD[UI.cid].hv; EVS[UI.cid] = e; persistEV(); }
+  function mark() { DIRTY = true; clearTimeout(SV); SV = setTimeout(saveLocal, 600); }
+  function nts(list) { return (list || []).map(function (n) { return '<div class="' + esc(n.t || 'info') + '">' + ({ warn: '⚠ ', info: 'ℹ ', bad: '✗ ', good: '✓ ' }[n.t] || '• ') + esc(n.m) + (n.q ? ' <span class="s">«' + esc(n.q) + '»</span>' : '') + '</div>'; }).join(''); }
+  function sentList(a) { return (a || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join(''); }
+  function kv(k, v) { return '<div class="kv"><span>' + esc(k) + '</span><b dir="auto">' + esc(v == null || v === '' ? '—' : v) + '</b></div>'; }
+  function reviewHTML(rv) {
+    if (!rv) return '<div class="s">لا قراءة تحليلية متاحة لهذا العمل (النص غير كافٍ أو لم يُحلَّل).</div>';
+    var h = '', m = rv.method || {}, r = rv.results || {}, rc = rv.recs || {}, ct = rv.cite || {}, im = rv.impact || {};
+    function sec(t, body) { return body ? '<details class="d"><summary>' + t + '</summary><div>' + body + '</div></details>' : ''; }
+    h += '<div class="chips"><span>النوع: <b>' + esc(rv.type || '—') + '</b></span><span>النموذج المعرفي: <b>' + esc((rv.paradigm && rv.paradigm.label) || '—') + '</b></span><span>الكلمات: <b>' + (rv.words || 0).toLocaleString('ar-SA') + '</b></span></div>';
+    h += sec('المشكلة والأهداف والأسئلة والأهمية', ['problem', 'objectives', 'questions', 'hypotheses', 'importance'].map(function (k) { var L = { problem: 'المشكلة', objectives: 'الأهداف', questions: 'الأسئلة', hypotheses: 'الفروض', importance: 'الأهمية' }[k]; return rv[k] && rv[k].length ? '<b>' + L + '</b><ul>' + sentList(rv[k]) + '</ul>' : ''; }).join('') + (rv.limits ? '<b>الحدود:</b> ' + esc(rv.limits) : ''));
+    h += sec('المنهج والعينة والأدوات', '<div class="chips">' + (m.designs && m.designs.length ? '<span>التصميم: <b>' + m.designs.map(function (d) { return esc(d.n); }).join('، ') + '</b></span>' : '') + (m.N ? '<span>حجم العينة: <b>' + m.N + '</b></span>' : '') + (m.sampling && m.sampling.length ? '<span>المعاينة: <b>' + m.sampling.map(esc).join('، ') + '</b></span>' : '') + (m.tool && m.tool.type && m.tool.type.length ? '<span>الأداة: <b>' + m.tool.type.map(esc).join('، ') + '</b></span>' : '') + (m.tests && m.tests.length ? '<span>الاختبارات: <b>' + m.tests.map(esc).join('، ') + '</b></span>' : '') + '</div>' + (m.adequacy ? '<div class="hint">' + esc(m.adequacy.why) + '</div>' : '') + (m.fit && m.fit.length ? '<div class="nt">' + m.fit.map(function (f) { return '<div class="' + esc(f[0]) + '">' + esc(f[1]) + '</div>'; }).join('') + '</div>' : ''));
+    h += sec('النتائج والتفسير', (r.findings && r.findings.length ? '<ul>' + sentList(r.findings) + '</ul>' : '') + '<div class="chips"><span>مؤشرات رقمية: <b>' + (r.numeric || 0) + '</b></span><span>جمل تفسير: <b>' + (r.interp || 0) + '</b></span><span>مقارنة بدراسات سابقة: <b>' + (r.compare || 0) + '</b></span><span>ربط بالإطار النظري: <b>' + (r.theoryLink ? 'نعم' : 'لا') + '</b></span></div>');
+    h += sec('التوصيات', (rc.items && rc.items.length ? '<ul>' + sentList(rc.items) + '</ul>' : '<div class="s">لم تُرصد توصيات صريحة.</div>') + '<div class="chips"><span>مشتقة من النتائج: <b>' + (rc.derived || 0) + '</b></span><span>عامة: <b>' + (rc.generic || 0) + '</b></span></div>');
+    h += sec('التوثيق والمراجع', '<div class="chips"><span>المراجع: <b>' + (ct.n || 0) + '</b></span><span>النمط: <b>' + esc(ct.style || '—') + '</b></span><span>الاتساق: <b>' + (ct.conform == null ? '—' : ct.conform + '%') + '</b></span><span>دقة التوثيق: <b>' + (ct.accuracy == null ? '—' : ct.accuracy + '%') + '</b></span><span>استشهادات داخل النص: <b>' + (ct.inText || 0) + '</b></span></div>' + (ct.issues && ct.issues.length ? '<div class="nt">' + ct.issues.slice(0, 12).map(function (x) { return '<div class="warn">' + esc(typeof x === 'string' ? x : (x.m || JSON.stringify(x))) + '</div>'; }).join('') + '</div>' : ''));
+    h += sec('الفجوة والإضافة العلمية', (rv.gap && rv.gap.length ? '<b>الفجوة:</b><ul>' + sentList(rv.gap) + '</ul>' : '<div class="s">لا فجوة بحثية مصرّح بها.</div>') + (rv.novelty && rv.novelty.length ? '<b>الإضافة/الابتكار:</b><ul>' + sentList(rv.novelty) + '</ul>' : ''));
+    h += sec('القيمة والأثر', '<ul><li><b>الحقل:</b> ' + esc(im.field || '—') + '</li><li><b>القيمة:</b> ' + esc((im.value || '').replace(/\n/g, ' — ')) + '</li><li><b>الأولويات الوطنية:</b> ' + esc(im.priorities || '—') + '</li><li><b>الجهات المستفيدة:</b> ' + esc(im.scope || '—') + '</li><li><b>أهداف التنمية المستدامة:</b> ' + esc(im.sdg || '—') + '</li></ul>');
+    return h;
+  }
+  function structHTML(st) { if (!st || !st.list) return '<div class="s">لا تحليل لبنية العمل.</div>'; return '<div class="chips">' + st.list.map(function (x) { return '<span title="' + esc(x.naWhy || (x.ev && x.ev[0] && x.ev[0].t) || '') + '" style="' + (x.ok ? '' : x.na ? 'opacity:.55' : 'background:#fde8e4') + '">' + (x.ok ? '✓ ' : x.na ? '— ' : '✗ ') + esc(x.l) + '</span>'; }).join('') + '</div><div class="s">اكتمال البنية: ' + st.okN + ' من ' + st.app + ' (' + st.pct + '%)</div>'; }
+  function vForm(b) {
+    if (!DEF) return; var A = DEF.award, list = myCands(); if (!list.length) { b.innerHTML = '<div class="card"><h3>لا أعمال بعد</h3><div class="mut">لم تصل الأعمال بعد. انتظر قليلًا أو ارجع إلى «الأعمال».</div></div>'; return; }
+    var cand = CD[UI.cid]; if (!cand || list.indexOf(cand) < 0) { UI.cid = list[0].id; cand = list[0]; openCur(); }
+    var idx = list.indexOf(cand), an = cand.an || {}, ig = an.integ, sg = cand.sug || {}, ed = canEdit() && !coiBlocked(cand), dis = ed ? '' : ' disabled';
+    var head = '<div class="card"><div class="row2"><button class="btn s l" id="fPrev"' + (idx > 0 ? '' : ' disabled') + '>→ السابق</button><select class="i" id="fSel" style="flex:1;min-width:220px">' + list.map(function (c) { return '<option value="' + c.id + '"' + (c.id === cand.id ? ' selected' : '') + '>' + (list.indexOf(c) + 1) + '. ' + esc((c.title || c.name || '').slice(0, 90)) + ' — ' + esc(c.dept || '') + ' [' + stLabel(myStatus(c.id)) + ']</option>'; }).join('') + '</select><button class="btn s l" id="fNext"' + (idx < list.length - 1 ? '' : ' disabled') + '>التالي ←</button></div><div id="upd" class="hint" style="display:none">وصل تحديث لبيانات هذا العمل من البوابة. <button class="btn s" id="updGo">تحديث العرض</button></div></div>';
+    if (coiBlocked(cand)) { b.innerHTML = head + '<div class="card"><div class="alert">⛔ تعارض مصالح: هذا العمل من قسمك الأكاديمي («' + esc(cand.dept) + '»). لا يُتاح لك تقييمه، وسيُسند لمحكّم آخر.</div></div>'; wireHead(); return; }
+    var r0 = compute(cand, CUR);
+    var h = head + '<div class="card" style="border-top:4px solid ' + esc(A.color) + '"><h3 style="color:' + esc(A.color) + '">' + esc(cand.title || cand.name) + '</h3><div class="grid">' + (cand.fields || []).map(function (f) { return kv(f[0], f[1]); }).join('') + kv('القسم', cand.dept) + '</div>' +
+      (cand.intake && cand.intake.line ? '<div class="hint"><b>البيانات المستخرجة من الملف الرئيس:</b> ' + esc(cand.intake.line) + '</div>' : '') +
+      (cand.elig && !cand.elig.ok ? '<div class="alert">⚠ لم تُستوفَ شروط الترشح التالية — لا يدخل العمل الترتيب حتى تُستوفى:<ul>' + cand.elig.miss.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' : '') + '</div>';
+    h += '<div class="card"><h3>🔬 التحليل الآلي للعمل</h3>' + (an.words != null ? '<div class="chips"><span>الكلمات: <b>' + (an.words || 0).toLocaleString('ar-SA') + '</b></span><span>ملفات/روابط مقروءة: <b>' + (an.readable || 0) + '</b> من ' + ((an.files || 0) + (an.links || 0)) + '</span>' + (ig ? '<span>التشابه: <b>' + ig.sim + '%</b></span><span>الكتابة الآلية: <b>' + ig.ai + '%</b></span><span>مؤشر النزاهة: <b>' + ig.integrity + ' (' + esc(ig.grade) + ')</b></span><span>المراجع: <b>' + (ig.refs || 0) + '</b></span><span>مراجع آخر 5 سنوات: <b>' + (ig.recent5 == null ? '—' : ig.recent5 + '%') + '</b></span>' : '') + '</div>' : '<div class="s">لا تحليل آلي لنص هذا العمل (قد يكون تقييمه معتمدًا على بيانات البوابة).</div>') +
+      '<details class="d"><summary>بنية العمل (المقدمة، المشكلة، الأهداف، المنهج…)</summary><div>' + structHTML(an.struct) + '</div></details>' +
+      '<details class="d"><summary>القراءة التحليلية الوصفية (المنهج، العينة، النتائج، التوثيق، القيمة والأثر)</summary><div>' + reviewHTML(an.review) + '</div></details>' +
+      (an.deep ? '<details class="d"><summary>مؤشرات الكتابة والمراجع والإحصاء</summary><div class="chips"><span>الجمل: <b>' + an.deep.sent + '</b></span><span>متوسط طول الجملة: <b>' + an.deep.avgLen + '</b></span><span>أخطاء لغوية/إملائية: <b>' + ((an.deep.lang2 && (an.deep.lang2.dupW + an.deep.lang2.spP + an.deep.lang2.hamza)) || 0) + '</b></span>' + (an.deep.refs ? '<span>مراجع: <b>' + an.deep.refs.n + '</b></span><span>DOI: <b>' + an.deep.refs.doi + '</b></span><span>الأحدث: <b>' + (an.deep.refs.newest || '—') + '</b></span>' : '') + (an.deep.stat ? '<span>قيم p: <b>' + an.deep.stat.p + '</b></span><span>ألفا: <b>' + (an.deep.stat.alphas || []).join('، ') + '</b></span>' : '') + '</div></div></details>' : '') +
+      (an.works && an.works.n ? '<details class="d"><summary>أعمال الباحث (' + an.works.n + ' عملًا — متوسط الجودة ' + an.works.avg + '%)</summary><div><ol>' + (an.works.list || []).slice(0, 60).map(function (w) { return '<li>' + esc(w.title) + (w.q != null ? ' <span class="s">(جودة ' + w.q + '%)</span>' : '') + '</li>'; }).join('') + '</ol></div></details>' : '') +
+      '<div class="row2"><button class="btn s l" id="fTxt">📄 قراءة النص وأدواته</button><span class="s">' + (cand.files || []).map(function (f) { return esc(f.name || f.link) + (f.words ? ' (' + f.words.toLocaleString('ar-SA') + ' كلمة)' : ''); }).join(' · ') + '</span></div></div>';
+    var evs = '<div class="row2"><b>حالة تقييمي:</b> <span class="tag ' + (r0.complete ? (r0.excluded ? 'bad' : 'ok') : 'dr') + '">' + (r0.complete ? (r0.excluded ? 'استبعاد' : 'مكتمل') : 'غير مكتمل') + '</span> ' + sendState(cand.id) + '</div>';
+    h += '<div class="card"><h3>✍️ نموذج التقييم الفردي — ' + esc(A.name) + '</h3>' + (ed ? '' : '<div class="alert">' + esc(stateMsg() || 'العرض فقط') + '</div>') + evs +
+      (ed ? '<div class="row2"><button class="btn g" id="fAll">✨ تطبيق كل الاقتراحات الآلية المتاحة</button><span class="s">يقيّم كل بند وفق محدداته من تحليل الملفات وبيانات البوابة — يبقى القرار لك.</span></div>' : '') +
+      '<div class="wrapt"><table class="f"><thead><tr><th>م</th><th>المعيار الرئيس</th><th>المحدد التفصيلي</th><th>الدرجة</th><th>مستوى التقييم</th><th>الممنوحة</th><th style="min-width:260px">ملاحظات والأدلة</th></tr></thead><tbody>' +
+      A.criteria.map(function (c, i) {
+        var s = CUR.scores[c.id] || {}, na = isNA(c, cand, s), g = sg[c.id];
+        var naBox = c.na && !c.naWhen ? '<label class="s"><input type="checkbox" data-na="' + c.id + '"' + (s.na ? ' checked' : '') + dis + '> ' + esc(c.na) + '</label>' : (c.naWhen && na ? '<div class="s">' + esc(c.na) + '</div>' : '');
+        return '<tr data-c="' + c.id + '" class="' + (na ? 'na' : '') + '"><td class="c">' + (i + 1) + '</td><td><b>' + esc(c.t) + '</b></td><td class="s">' + esc(c.fd || c.d) + '<div class="rub">' + esc(c.note) + '</div>' + (c.gap ? '<div class="gap">' + esc(c.gap) + '</div>' : '') + '</td><td class="c"><b>' + c.m + '</b></td>' +
+          '<td>' + (na ? '—' : '<select class="i" data-lv="' + c.id + '"' + dis + '><option value="">— اختر —</option>' + c.lv.map(function (l, k) { var sel = s.lvl === l[0] || (s.lvl == null && s.v !== undefined && s.v === l[1]); return '<option value="' + k + '"' + (sel ? ' selected' : '') + '>' + esc(l[0]) + ' (' + (l[1] === EXC ? 'استبعاد' : l[1]) + ')</option>'; }).join('') + '</select>') + naBox +
+          (g && !na ? '<div class="sug' + (g.v == null ? ' warn' : '') + '">💡 ' + (g.cf ? '<span class="cf ' + esc(g.cf[0]) + '" title="' + esc(g.cf[1]) + '">ثقة ' + ({ h: 'عالية', m: 'متوسطة', l: 'منخفضة' }[g.cf[0]] || '') + '</span> ' : '') + (g.v != null ? '<b>مقترح: ' + g.v + (g.lvl ? ' — ' + esc(g.lvl) : '') + '</b> ' : '') + '<span>' + esc(g.why || '') + '</span>' + (g.src ? ' <span class="s">[' + esc(g.src) + ']</span>' : '') + (g.v != null && ed ? '<br><button class="btn s" data-sg="' + c.id + '">اعتمد المقترح</button>' : '') + (g.sn && g.sn.length ? '<details><summary class="s">أدلة المقترح (' + g.sn.length + ')</summary>' + g.sn.map(function (x) { return '<div class="s" dir="auto">• ' + esc(typeof x === 'string' ? x : (x.t || x.title || JSON.stringify(x))) + '</div>'; }).join('') + '</details>' : '') + '</div>' : '') + '</td>' +
+          '<td class="c">' + (na ? 'لا ينطبق' : (s.v === EXC ? '<b style="color:var(--bad)">استبعاد</b>' : '<input class="i" type="number" min="0" max="' + c.m + '" step="0.5" data-v="' + c.id + '" value="' + (s.v != null && s.v !== '' ? s.v : '') + '" style="width:74px"' + dis + '>')) + '</td>' +
+          '<td><textarea class="i" data-nt="' + c.id + '" rows="' + (s.note && s.note.length > 160 ? 6 : 3) + '" placeholder="ملاحظات / الأدلة"' + dis + '>' + esc(s.note || '') + '</textarea>' + (!na && cand.notes && cand.notes[c.id] && cand.notes[c.id].length ? '<div class="nt">' + nts(cand.notes[c.id]) + '</div>' : '') + (devOf(c, s, g) ? '<div class="dev">⚠ الدرجة تختلف جوهريًا عن المقترح الآلي (' + g.v + ') — اكتب مبرِّرًا في الملاحظات.</div>' : '') + '</td></tr>';
+      }).join('') + '</tbody></table></div>' +
+      '<div class="sum" id="fSum"></div>' +
+      '<div class="grid"><label class="s">التوصية<select class="i" id="fRec" style="width:100%"' + dis + '><option value="">— اختر —</option>' + A.recs.map(function (x) { return '<option' + (CUR.rec === x ? ' selected' : '') + '>' + esc(x) + '</option>'; }).join('') + '</select></label><label class="s">تاريخ التقييم<input class="i" type="date" id="fDate" value="' + esc(CUR.date || '') + '" style="width:100%"' + dis + '></label></div>' +
+      '<label class="s">ملاحظات عامة<textarea class="i" id="fNotes" rows="3"' + dis + '>' + esc(CUR.notes || '') + '</textarea></label>' +
+      '<div class="row2">' + (ed ? '<button class="btn" id="fSave">💾 حفظ وإرسال إلى البوابة</button>' : '') + '<button class="btn l" id="fPrint">🖨 النموذج المعبأ</button>' + (A.instructions && A.instructions.length ? '' : '') + '</div>' +
+      (A.instructions && A.instructions.length ? '<div class="hint"><b>تعليمات التحكيم:</b> ' + A.instructions.map(esc).join(' — ') + '</div>' : '') + '</div>';
+    b.innerHTML = h; wireHead(); sum();
+    function wireHead() {
+      $('#fSel', b).onchange = function (e) { if (DIRTY) saveLocal(); UI.cid = e.target.value; openCur(); render(); };
+      $('#fPrev', b).onclick = function () { if (DIRTY) saveLocal(); UI.cid = list[idx - 1].id; openCur(); render(); window.scrollTo(0, 0); };
+      $('#fNext', b).onclick = function () { if (DIRTY) saveLocal(); UI.cid = list[idx + 1].id; openCur(); render(); window.scrollTo(0, 0); };
+      var u = $('#updGo', b); if (u) u.onclick = function () { saveLocal(); render(); };
+    }
+    if (coiBlocked(cand)) return;
+    function sum() {
+      var r = compute(cand, CUR), box = $('#fSum', b); if (!box) return r;
+      var auto = r.complete && !r.excluded ? (r.meets ? A.recs[0] : A.recs[A.recs.length - 1]) : '';
+      box.innerHTML = '<div><span>الدرجة الإجمالية</span><b>' + nf(r.total) + ' / ' + r.max + '</b>' + (r.max !== A.total ? '<span class="s">= ' + nf(r.scaled) + ' من ' + A.total + ' بعد استبعاد ما لا ينطبق</span>' : '') + '</div><div><span>النسبة</span><b>' + nf(r.pct, 1) + '%</b></div><div><span>الدرجة من ' + A.total + '</span><b>' + nf(r.scaled) + '</b></div><div><span>التقدير</span><b style="font-size:14px">' + (r.excluded ? 'استبعاد' : esc(r.grade)) + '</b></div><div><span>البنود المقيَّمة</span><b>' + r.filled + ' / ' + r.need + '</b></div>' + (auto ? '<div><span>التوصية المتسقة</span><b style="font-size:13px">' + esc(auto) + '</b></div>' : '');
+      return r;
+    }
+    function crit(id) { return A.criteria.filter(function (x) { return x.id === id; })[0]; }
+    function sc(id) { return CUR.scores[id] = CUR.scores[id] || {}; }
+    var keep = function () { mark(); render(); };
+    b.addEventListener('change', function (e) {
+      var t = e.target;
+      if (t.dataset.lv) { var c = crit(t.dataset.lv), l = c.lv[+t.value], s = sc(c.id); if (!l) { s.lvl = null; mark(); sum(); return; } s.lvl = l[0]; s.auto = false; if (l[1] === EXC) { s.v = EXC; keep(); return; } s.v = l[1]; var vi = $('[data-v="' + c.id + '"]', b); if (vi) vi.value = l[1]; else { keep(); return; } mark(); sum(); }
+      else if (t.dataset.na) { var s2 = sc(t.dataset.na); s2.na = t.checked; keep(); }
+      else if (t.id === 'fRec') { CUR.rec = t.value; mark(); sum(); } else if (t.id === 'fDate') { CUR.date = t.value; mark(); }
+    });
+    b.addEventListener('input', function (e) {
+      var t = e.target;
+      if (t.dataset.v) { var c = crit(t.dataset.v), s = sc(c.id); if (+t.value > c.m) t.value = c.m; if (+t.value < 0) t.value = 0; s.v = t.value === '' ? null : +t.value; s.auto = false; var lv = c.lv.filter(function (x) { return x[1] === +t.value; })[0]; s.lvl = lv ? lv[0] : null; var sl = $('[data-lv="' + c.id + '"]', b); if (sl) sl.value = lv ? String(c.lv.indexOf(lv)) : ''; mark(); sum(); }
+      else if (t.dataset.nt) { sc(t.dataset.nt).note = t.value; mark(); } else if (t.id === 'fNotes') { CUR.notes = t.value; mark(); }
+    });
+    b.addEventListener('click', function (e) {
+      var g = e.target.closest('[data-sg]'); if (g) { var c = crit(g.dataset.sg), x = sg[c.id], s = sc(c.id); if (x && x.v != null) { s.v = x.v; s.lvl = x.lvl || null; s.auto = true; s.na = false; if (!s.note) s.note = 'تقييم آلي (' + (x.src || '') + '): ' + (x.why || ''); keep(); } return; }
+      if (e.target.closest('#fAll')) { var n = 0, miss = []; A.criteria.forEach(function (c) { var x = sg[c.id]; if (isNA(c, cand, sc(c.id))) return; if (x && x.v != null) { var s = sc(c.id); s.v = x.v; s.lvl = x.lvl || null; s.auto = true; if (!s.note) s.note = 'تقييم آلي (' + (x.src || '') + '): ' + (x.why || ''); n++; } else miss.push(c.t); }); if (!CUR.rec) { var r0 = compute(cand, CUR); if (r0.complete && !r0.excluded) CUR.rec = r0.meets ? A.recs[0] : A.recs[A.recs.length - 1]; } mark(); render(); toast(n ? 'قُيِّم ' + n + ' بندًا آليًا' + (miss.length ? ' — يلزم تقديرك لـ ' + miss.length + ': ' + miss.join('، ') : '') : 'لا اقتراحات آلية متاحة لهذا العمل'); return; }
+      if (e.target.closest('#fTxt')) { go('text', cand.id); return; }
+      if (e.target.closest('#fPrint')) { printEval(cand.id, CUR); return; }
+      if (e.target.closest('#fSave')) submit(cand, A, sg, sum);
+    });
+  }
+  async function submit(cand, A, sg, sum) {
+    if (!canEdit()) { toast(stateMsg()); return; } if (coiBlocked(cand)) { toast('تعارض مصالح'); return; }
+    var r = sum(), nm = function (c) { return c.t; };
+    var ex = A.criteria.filter(function (c) { var s = CUR.scores[c.id] || {}; return s.v === EXC && !(s.note && s.note.replace(/^تقييم آلي[^:]*:/, '').trim().length >= 8); });
+    if (ex.length) { alert('وثّق سبب الاستبعاد في ملاحظات البند التالي قبل الإرسال:\n• ' + ex.map(nm).join('\n• ')); return; }
+    var devs = A.criteria.filter(function (c) { var s = CUR.scores[c.id] || {}; return devOf(c, s, sg[c.id]) && !(s.note && !/^تقييم آلي/.test(s.note) && s.note.length >= 8); });
+    if (devs.length && !confirm('البنود التالية منحتَ فيها درجة تختلف جوهريًا عن المقترح الآلي دون مبرر مكتوب في الملاحظات:\n• ' + devs.map(function (c) { return c.t + ' (المقترح ' + sg[c.id].v + ' — الممنوح ' + CUR.scores[c.id].v + ')'; }).join('\n• ') + '\n\nالأفضل كتابة المبرر. هل تريد الإرسال دون مبرر؟')) return;
+    if (!r.complete && !confirm('النموذج غير مكتمل (' + r.filled + ' من ' + r.need + ' بنود).\nيُرسل كمسودة ولا يدخل المتوسط حتى يكتمل. متابعة؟')) return;
+    if (r.complete && !r.excluded && CUR.rec && A.recs.length === 2 && CUR.rec !== (r.meets ? A.recs[0] : A.recs[1]) && !confirm('التوصية المختارة «' + CUR.rec + '» لا تتسق مع الدرجة (' + nf(r.scaled) + ' مقابل درجة اجتياز ' + DEF.thr + '). متابعة؟')) return;
+    var o = EVS[cand.id], e = clone(CUR); e.rv = ((o && o.rv) || 0) + 1; e.ts = Date.now(); e.sent = 'pend'; e.hv = cand.hv; EVS[cand.id] = e; DIRTY = false; CUR = clone(e); persistEV();
+    var ok = await sendEval(cand.id); toast(ok ? '✅ أُرسل التقييم إلى البوابة' : '⏳ حُفظ التقييم وسيُرسل عند عودة الاتصال'); render();
+  }
+  /* ═ تقييماتي ═ */
+  function vMine(b) {
+    var A = DEF.award, list = myCands(), rows = list.filter(function (c) { return EVS[c.id]; });
+    b.innerHTML = '<div class="card"><h1>تقييماتي</h1><div class="grid">' + kv('الاسم', ME.name) + kv('القسم', ME.dept === '-' ? 'جهة خارجية' : ME.dept) + kv('رمز المحكّم', ME.jid) + kv('المنجز', rows.filter(function (c) { var s = myStatus(c.id); return s === 'ok' || s === 'ex'; }).length + ' من ' + list.length) + '</div><div class="hint">احتفظ برمز المحكّم: يتيح لك استعادة تقييماتك على أي جهاز من شاشة «بياناتي» (انقر اسمك أعلى الصفحة ثم أعد الدخول بالرمز عبر نافذة جديدة).</div>' +
+      '<div class="row2"><button class="btn l" id="mAll">إعادة إرسال كل تقييماتي</button><button class="btn l" id="mJs">تصدير تقييماتي (JSON)</button><button class="btn l" id="mPr">طباعة ملخص تقييماتي</button></div>' +
+      '<div class="wrapt"><table class="t"><thead><tr><th>#</th><th>العمل</th><th>القسم</th><th class="c">الدرجة (' + A.total + ')</th><th class="c">النسبة</th><th>التقدير</th><th>التوصية</th><th>الحالة</th><th>الإرسال</th><th></th></tr></thead><tbody>' + (rows.length ? rows.map(function (c, i) { var e = EVS[c.id], r = compute(c, e); return '<tr><td class="c">' + (i + 1) + '</td><td dir="auto"><b>' + esc(c.title || c.name) + '</b></td><td class="s">' + esc(c.dept) + '</td><td class="c"><b>' + (r.excluded ? '—' : nf(r.scaled)) + '</b></td><td class="c">' + (r.excluded ? '—' : nf(r.pct, 1) + '%') + '</td><td class="s">' + (r.excluded ? 'استبعاد' : esc(r.grade)) + '</td><td class="s">' + esc(e.rec || '—') + '</td><td><span class="tag ' + (r.complete ? (r.excluded ? 'bad' : 'ok') : 'dr') + '">' + (r.complete ? (r.excluded ? 'استبعاد' : 'مكتمل') : 'مسودة') + '</span></td><td>' + sendState(c.id) + '</td><td><button class="btn s" data-open="' + c.id + '">فتح</button> <button class="btn s l" data-pr="' + c.id + '">طباعة</button></td></tr>'; }).join('') : '<tr><td colspan="10" class="c s" style="padding:20px">لم تبدأ أي تقييم بعد.</td></tr>') + '</tbody></table></div></div>';
+    b.onclick = function (e) { var o = e.target.closest('[data-open]'); if (o) return go('form', o.dataset.open); var p = e.target.closest('[data-pr]'); if (p) return printEval(p.dataset.pr, EVS[p.dataset.pr]); };
+    $('#mAll', b).onclick = async function () { var n = 0; for (var k in EVS) { if (EVS[k].sent === 'dirty') continue; if (await sendEval(k)) n++; } toast('أُعيد إرسال ' + n + ' تقييم'); render(); };
+    $('#mJs', b).onclick = function () { var o = { judge: ME, award: A.id, cycle: DEF.cycle, evals: EVS }, a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(o, null, 1)], { type: 'application/json' })); a.download = 'تقييماتي-' + A.short + '-' + DEF.cycle.replace('/', '-') + '.json'; document.body.appendChild(a); a.click(); setTimeout(function () { a.remove(); }, 500); };
+    $('#mPr', b).onclick = function () { printAll(rows); };
+  }
+  function evHTML(c, e) {
+    var A = DEF.award, r = compute(c, e);
+    return '<h2>' + esc(c.title || c.name) + '</h2><p>القسم: ' + esc(c.dept) + ' — المحكّم: ' + esc(ME.name) + ' (' + esc(ME.dept === '-' ? 'جهة خارجية' : ME.dept) + ') — التاريخ: ' + esc(e.date || '') + '</p><table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;font-size:13px"><tr style="background:#0a2a44;color:#fff"><th>م</th><th>المعيار</th><th>الدرجة</th><th>المستوى</th><th>الممنوحة</th><th>الملاحظات</th></tr>' + A.criteria.map(function (cr, i) { var s = (e.scores || {})[cr.id] || {}, na = isNA(cr, c, s); return '<tr><td>' + (i + 1) + '</td><td>' + esc(cr.t) + '</td><td>' + cr.m + '</td><td>' + (na ? 'لا ينطبق' : esc(s.lvl || '—')) + '</td><td>' + (na ? '—' : (s.v === EXC ? 'استبعاد' : (s.v == null ? '—' : s.v))) + '</td><td>' + esc(s.note || '') + '</td></tr>'; }).join('') + '<tr><td colspan="4"><b>المجموع</b></td><td colspan="2"><b>' + nf(r.total) + ' / ' + r.max + ' — ' + nf(r.scaled) + ' من ' + A.total + ' (' + nf(r.pct, 1) + '%) — ' + (r.excluded ? 'استبعاد' : esc(r.grade)) + '</b></td></tr></table><p><b>التوصية:</b> ' + esc(e.rec || '—') + '</p><p><b>ملاحظات عامة:</b> ' + esc(e.notes || '—') + '</p>';
+  }
+  function popup(title, body) { var w = window.open('', '_blank'); if (!w) { toast('اسمح بالنوافذ المنبثقة للطباعة'); return; } w.document.write('<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><title>' + esc(title) + '</title><style>body{font-family:Cairo,Tahoma,Arial;padding:24px;line-height:1.8}h1{color:#0a2a44}h2{color:#00566a;border-bottom:2px solid #b88d3a;padding-bottom:4px;page-break-before:auto}@media print{h2{page-break-before:always}h2:first-of-type{page-break-before:auto}}</style></head><body><h1>' + esc(title) + '</h1>' + body + '<script>setTimeout(function(){window.print()},400)<\/script></body></html>'); w.document.close(); }
+  function printEval(cid, e) { var c = CD[cid]; if (!c || !e) return; popup('نموذج تقييم فردي — ' + DEF.award.name, evHTML(c, e)); }
+  function printAll(rows) { popup('ملخص تقييمات المحكّم ' + ME.name + ' — ' + DEF.award.name + ' — ' + DEF.cycle, rows.map(function (c) { return evHTML(c, EVS[c.id]); }).join('')); }
+  function vGuide(b) { b.innerHTML = '<div class="card">' + jdGuide(DEF) + '</div>'; }
+  /* ═ أدوات النص والتحليل ═ */
+  var STOP = 'في من على إلى عن مع أن إن كان كانت يكون تكون هذا هذه ذلك تلك التي الذي الذين التى هو هي هم هن ما لا لم لن قد كل بعد قبل بين حيث عند عندما أو ثم كما لدى لذلك أي إذا اذا وقد وفي ومن وعلى وإلى وان وإن وهو وهي ولا وما كذلك فقد منه منها فيه فيها به بها له لها عليه عليها أيضا حتى بين خلال نحو غير دون إلا الا سوف ضمن عبر يتم تم يمكن the of and to in a is that for on with as by are was were be this it from or an at which have has not can also their its been more than'.split(/\s+/).reduce(function (o, w) { o[normD(w).replace(/^ال/, '')] = 1; o[normD(w)] = 1; return o; }, {});
+  function toks(t) { return (String(t).match(/[A-Za-zء-ي][A-Za-zء-يً-ٰٟ]{1,}/g) || []).map(function (w) { var n = normD(w); return /^[a-z]/.test(n) ? n : n.replace(/^ال/, ''); }).filter(function (w) { return w.length > 2 && !STOP[w]; }); }
+  function hl(text, re, cap) { var out = '', last = 0, n = 0, m; re.lastIndex = 0; while ((m = re.exec(text)) !== null && n < (cap || 3000)) { if (!m[0]) { re.lastIndex++; continue; } out += esc(text.slice(last, m.index)) + '<mark data-m="' + n + '">' + esc(m[0]) + '</mark>'; last = m.index + m[0].length; n++; } return { html: out + esc(text.slice(last)), n: n }; }
+  function ctxOf(text, re, cap, w) { var o = [], m; re.lastIndex = 0; w = w || 70; while ((m = re.exec(text)) !== null && o.length < (cap || 40)) { if (!m[0]) { re.lastIndex++; continue; } o.push({ i: m.index, s: (m.index > w ? '…' : '') + text.slice(Math.max(0, m.index - w), m.index) + '⟦' + m[0] + '⟧' + text.slice(m.index + m[0].length, m.index + m[0].length + w) + '…' }); } return o; }
+  function curText() { var fs = filesOf(UI.tcid); if (UI.tfile >= 0) { var f = fs.filter(function (x) { return x.i === UI.tfile; })[0]; return f ? f.text : ''; } return fs.map(function (f) { return f.text; }).join('\n\n'); }
+  function statsOf(t) { var w = (t.match(/\S+/g) || []), ar = (t.match(/[؀-ۿ]{2,}/g) || []).length, en = (t.match(/[A-Za-z]{2,}/g) || []).length, sents = t.split(/[.!؟?\n]+\s*/).filter(function (s) { return s.trim().split(/\s+/).length > 2; }), paras = t.split(/\n\s*\n/).filter(function (s) { return s.trim().length > 20; }), u = {}; toks(t).forEach(function (x) { u[x] = 1; }); var tn = toks(t).length;
+    return { chars: t.length, words: w.length, sents: sents.length, paras: paras.length, avg: sents.length ? Math.round(w.length / sents.length * 10) / 10 : 0, ar: ar, en: en, uniq: Object.keys(u).length, ttr: tn ? Math.round(Object.keys(u).length / tn * 1000) / 10 : 0, long: sents.filter(function (s) { return s.trim().split(/\s+/).length > 45; }).length, mins: Math.round(w.length / 200) }; }
+  function keywords(t) { var f = {}, b = {}, a = toks(t); a.forEach(function (w, i) { f[w] = (f[w] || 0) + 1; if (i) { var k = a[i - 1] + ' ' + w; b[k] = (b[k] || 0) + 1; } }); var top = function (o, n, min) { return Object.keys(o).filter(function (k) { return o[k] >= min; }).sort(function (x, y) { return o[y] - o[x]; }).slice(0, n).map(function (k) { return [k, o[k]]; }); }; return { uni: top(f, 40, 3), bi: top(b, 25, 3), total: a.length }; }
+  function outline(t) {
+    var SEC = /^(المقدمة|مقدمة|المستخلص|الملخص|ملخص|مستخلص|مشكلة (?:الدراسة|البحث)|أهداف|أسئلة|فروض|أهمية|حدود|مصطلحات|الإطار النظري|الدراسات السابقة|منهج|عينة|أدوات|نتائج|مناقشة|توصيات|مقترحات|المراجع|قائمة المراجع|المصادر|الملاحق|خاتمة|الخاتمة|abstract|introduction|method|methodology|results|discussion|conclusion|references|literature review|recommendations)/i, CH = /^(الفصل|الباب|المبحث|المحور|المطلب|القسم|chapter|section)\s/i, OR = /^(أولا|ثانيا|ثالثا|رابعا|خامسا|سادسا|أولاً|ثانياً|ثالثاً|رابعاً|خامساً)\b/, NUM = /^\d{1,2}(?:\.\d{1,2}){0,3}[\.\-)]?\s+\S/;
+    var out = [], pos = 0; t.split('\n').forEach(function (ln) { var s = ln.trim(), st = pos; pos += ln.length + 1; if (!s || s.length > 90 || /[.،؛:]$/.test(s) && !SEC.test(s) && !CH.test(s)) return; var lvl = CH.test(s) ? 1 : (SEC.test(s) ? 1 : (OR.test(s) ? 2 : (NUM.test(s) && s.length < 80 ? (s.match(/\./g) || []).length + 1 : 0))); if (lvl) out.push({ s: s, i: st, l: Math.min(lvl, 4) }); }); return out.slice(0, 300);
+  }
+  function refsOf(t) {
+    var re = /(?:^|\n)\s*(قائمة المراجع|المراجع(?: العربية| والمصادر)?|المصادر والمراجع|المصادر|references|bibliography)\s*[:：]?\s*(?:\n|$)/gi, m, last = -1; while ((m = re.exec(t)) !== null) { if (m.index > t.length * 0.25) last = m.index + m[0].length; }
+    if (last < 0) return { found: false, items: [] }; var blk = t.slice(last), lines = blk.split('\n'), items = [], cur = '';
+    lines.forEach(function (ln) { var s = ln.trim(); if (!s) { if (cur) { items.push(cur); cur = ''; } return; } if (cur && /^[؀-ۿA-Z][^()]{0,80}[(\[]\s*(?:19|20)\d\d/.test(s)) { items.push(cur); cur = s; } else cur = cur ? cur + ' ' + s : s; }); if (cur) items.push(cur);
+    items = items.filter(function (x) { return x.length > 25 && x.length < 900; }).slice(0, 600); var yr = new Date().getFullYear();
+    return { found: true, items: items.map(function (x) { var y = (x.match(/(?:19|20)\d\d/) || [])[0], d = (x.match(/10\.\d{4,9}\/[^\s"<>)]+/) || [])[0], u = /https?:\/\//.test(x); return { t: x, y: y ? +y : 0, d: d || '', u: u, ar: /[؀-ۿ]/.test(x.slice(0, 40)) }; }), yr: yr };
+  }
+  var NUMP = [['قيم الدلالة (p)', /\b[pP]\s*[<=>≤≥]\s*0?[.٫]\d+/g], ['حجوم العينة', /\b[nN]\s*=\s*\d+|(?:عينة|عينه)[^.\n]{0,40}?\d{2,5}|\d{2,5}\s*(?:طالب|طالبة|مشارك|مشاركا|مفردة|معلم|معلمة|فرد)/g], ['الثبات (ألفا/كرونباخ)', /(?:ألفا|الفا|كرونباخ|Cronbach|α)[^.\n]{0,30}?0?[.٫]\d+/g], ['النسب المئوية', /\d+(?:[.٫]\d+)?\s*%/g], ['إحصاءات الاختبارات (t, F, r…)', /(?:\b[tFrZ]|χ2|ت|ف)\s*=\s*-?\d+(?:[.٫]\d+)?/g], ['حجم الأثر', /(?:η2|ηp2|eta|Cohen|حجم الأثر|\bd\s*=)[^.\n]{0,25}\d/gi], ['المتوسطات والانحرافات', /(?:\bM\s*=|\bSD\s*=|المتوسط|الانحراف المعياري)[^.\n]{0,25}?\d+(?:[.٫]\d+)?/g]];
+  function loadBar(cid) { return '<div id="tstat" class="s">' + loadInfo(cid) + '</div>'; }
+  function vText(b) {
+    var list = myCands(); if (!list.length) { b.innerHTML = '<div class="card"><h3>لا أعمال بعد</h3></div>'; return; }
+    var cid = UI.tcid && CD[UI.tcid] ? UI.tcid : (UI.cid && CD[UI.cid] ? UI.cid : list[0].id); if (cid !== UI.tcid) { UI.tcid = cid; UI.tfile = -1; } var c = CD[cid], fs = filesOf(cid), T = curText(), ready = txtReady(cid);
+    var TT = [['view', 'قراءة النص'], ['search', 'بحث'], ['kw', 'الكلمات المفتاحية'], ['outline', 'العناوين والبنية'], ['refs', 'المراجع'], ['nums', 'الأرقام والإحصاءات'], ['stats', 'مؤشرات النص']];
+    b.innerHTML = '<div class="card"><h1>أدوات النص والتحليل</h1><div class="mut">اقرأ النص المستخرج من ملفات العمل وحلّله واستخرج بياناته. (النص المستخرج آليًا قد يحوي أخطاء تعرّف؛ راجع الملف الأصلي عند الشك.)</div><div class="row2"><select class="i" id="tW" style="flex:1;min-width:220px">' + list.map(function (x) { return '<option value="' + x.id + '"' + (x.id === cid ? ' selected' : '') + '>' + esc((x.title || x.name || '').slice(0, 90)) + ' — ' + esc(x.dept || '') + '</option>'; }).join('') + '</select><select class="i" id="tF"><option value="-1">كل الملفات (' + ((c.files || []).length) + ')</option>' + (c.files || []).map(function (f) { return '<option value="' + f.i + '"' + (UI.tfile === f.i ? ' selected' : '') + '>' + esc(f.name || f.link) + '</option>'; }).join('') + '</select>' + loadBar(cid) + '</div>' +
+      '<div class="tabs" style="margin:6px 0 0;border-bottom:1px solid var(--b)">' + TT.map(function (t) { return '<button data-tt="' + t[0] + '" style="background:' + (UI.tt === t[0] ? 'var(--n)' : '#e9f1f6') + ';color:' + (UI.tt === t[0] ? '#fff' : 'var(--n)') + ';border-radius:10px 10px 0 0">' + t[1] + '</button>'; }).join('') + '</div><div id="tbody" style="margin-top:10px"></div></div>';
+    $('#tW', b).onchange = function (e) { UI.tcid = e.target.value; UI.tfile = -1; render(); }; $('#tF', b).onchange = function (e) { UI.tfile = +e.target.value; render(); };
+    $('.tabs', b).onclick = function (e) { var t = e.target.closest('[data-tt]'); if (t) { UI.tt = t.dataset.tt; render(); } };
+    var tb = $('#tbody', b); if (!T) { tb.innerHTML = '<div class="hint">' + (ready || !(c.files || []).some(function (f) { return f.nc; }) ? 'لا نص مستخرج لهذا العمل (قد يكون تقييمه معتمدًا على بيانات البوابة أو الملفات صور/غير قابلة للاستخراج).' : '⏳ يُستلم النص من البوابة… لا تغلق الصفحة (قد يستغرق عدة ثوانٍ للأعمال الكبيرة).') + '</div>'; return; }
+    var P = UI.tt;
+    if (P === 'view' || P === 'search') {
+      var q = UI.tq, re = q ? qre(q) : null, H = q ? hl(T, re, 4000) : null;
+      var bar = '<div class="row2"><input class="i" id="tQ" placeholder="ابحث في النص (كلمة أو عبارة — يُتجاهل الفرق بين الهمزات والتشكيل)" value="' + esc(q) + '" style="flex:1;min-width:200px"><button class="btn s" id="tPv">▲</button><button class="btn s" id="tNx">▼</button><span class="s" id="tCnt">' + (q ? H.n + ' تطابق' : '') + '</span></div>';
+      var qt = '';
+      if (P === 'view' && ME && CUR && UI.cid === cid && canEdit()) qt = '<div class="row2"><span class="s">انقل مقطعًا محددًا إلى ملاحظات بند:</span><select class="i" id="qC">' + DEF.award.criteria.map(function (cr, i) { return '<option value="' + cr.id + '">' + (i + 1) + '. ' + esc(cr.t) + '</option>'; }).join('') + '</select><button class="btn s g" id="qGo">اقتباس إلى الملاحظات</button></div>';
+      if (P === 'view') tb.innerHTML = bar + qt + '<div class="txt" id="txtv" dir="auto">' + (H ? H.html : esc(T.slice(0, 400000))) + '</div>';
+      else { var cx = q ? ctxOf(T, qre(q), 80, 80) : []; tb.innerHTML = bar + (q ? '<div class="hint">' + H.n + ' تطابق في ' + (fs.length) + ' ملف(ات) — يُعرض أول ' + cx.length + ' سياقًا.</div><table class="t"><tbody>' + cx.map(function (x, i) { return '<tr><td class="c s">' + (i + 1) + '</td><td dir="auto">' + esc(x.s).replace(/⟦/g, '<mark>').replace(/⟧/g, '</mark>') + '</td><td><button class="btn s l" data-jmp="' + x.i + '">اذهب</button></td></tr>'; }).join('') + '</tbody></table>' : '<div class="s">اكتب كلمة أو عبارة للبحث.</div>'); }
+      var qi = $('#tQ', tb); qi.oninput = function () { UI.tq = qi.value; UI.tqCur = 0; clearTimeout(qi._t); qi._t = setTimeout(function () { var p = qi.selectionStart; render(); var w = $('#tQ'); if (w) { w.focus(); try { w.setSelectionRange(p, p); } catch (e) { } } }, 400); };
+      var go2 = function (d) { var ms = $$('#txtv mark'); if (!ms.length) return; UI.tqCur = (UI.tqCur + d + ms.length) % ms.length; ms.forEach(function (m) { m.classList.remove('cur'); }); var m = ms[UI.tqCur]; m.classList.add('cur'); m.scrollIntoView({ block: 'center', behavior: 'smooth' }); $('#tCnt').textContent = (UI.tqCur + 1) + ' / ' + ms.length; };
+      $('#tPv', tb).onclick = function () { go2(-1); }; $('#tNx', tb).onclick = function () { go2(1); };
+      tb.onclick = function (e) { var j = e.target.closest('[data-jmp]'); if (j) { UI.tt = 'view'; render(); var tv = $('#txtv'); if (tv) { var ms = $$('#txtv mark'); var pos = +j.dataset.jmp, best = null; var ratio = pos / Math.max(1, T.length); if (ms.length) { best = ms[Math.min(ms.length - 1, Math.floor(ratio * ms.length))]; best.classList.add('cur'); best.scrollIntoView({ block: 'center' }); } } return; } if (e.target.closest('#qGo')) { var sel = String(window.getSelection() || '').trim(); if (sel.length < 5) { toast('حدّد مقطعًا من النص أولًا'); return; } var cr = $('#qC').value, s = CUR.scores[cr] = CUR.scores[cr] || {}; s.note = (s.note ? s.note + '\n' : '') + '«' + sel.slice(0, 600) + '» — ' + (fs.length > 1 && UI.tfile >= 0 ? (fs.filter(function (f) { return f.i === UI.tfile; })[0] || {}).name : (c.title || '')); mark(); saveLocal(); toast('أُضيف الاقتباس إلى ملاحظات البند'); } };
+      if (q && P === 'view') go2(0);
+    } else if (P === 'kw') {
+      var K = keywords(T), mx = K.uni.length ? K.uni[0][1] : 1;
+      tb.innerHTML = '<div class="hint">إجمالي الكلمات الدالة (بعد استبعاد كلمات الوصل): ' + K.total.toLocaleString('ar-SA') + '</div><div class="grid" style="grid-template-columns:1fr 1fr"><div><h3>الكلمات الأكثر تكرارًا</h3><table class="t"><tbody>' + K.uni.map(function (x) { return '<tr><td dir="auto">' + esc(x[0]) + '</td><td class="c">' + x[1] + '</td><td style="width:40%"><div class="bar"><i style="width:' + Math.round(x[1] / mx * 100) + '%"></i></div></td></tr>'; }).join('') + '</tbody></table></div><div><h3>العبارات الثنائية المتكررة</h3><table class="t"><tbody>' + (K.bi.length ? K.bi.map(function (x) { return '<tr><td dir="auto">' + esc(x[0]) + '</td><td class="c">' + x[1] + '</td></tr>'; }).join('') : '<tr><td class="s">لا عبارات متكررة.</td></tr>') + '</tbody></table></div></div>';
+    } else if (P === 'outline') {
+      var O = outline(T); tb.innerHTML = O.length ? '<table class="t"><tbody>' + O.map(function (x) { return '<tr><td style="padding-right:' + (x.l * 16) + 'px" dir="auto">' + esc(x.s) + '</td><td class="c s">' + Math.round(x.i / Math.max(1, T.length) * 100) + '%</td><td><button class="btn s l" data-jmp="' + x.i + '" data-q="' + esc(x.s) + '">اذهب</button></td></tr>'; }).join('') + '</tbody></table>' : '<div class="hint">لم تُستخرج عناوين واضحة (قد يكون النص بلا تنسيق عناوين).</div>';
+      tb.onclick = function (e) { var j = e.target.closest('[data-jmp]'); if (j) { UI.tq = j.dataset.q; UI.tt = 'view'; render(); } };
+    } else if (P === 'refs') {
+      var R = refsOf(T); if (!R.found) { tb.innerHTML = '<div class="hint">لم يُعثر على قائمة مراجع في النص (لا عنوان «المراجع»/References في النصف الثاني من العمل).</div>'; return; }
+      var n = R.items.length, withY = R.items.filter(function (x) { return x.y; }), r5 = withY.filter(function (x) { return x.y >= R.yr - 5; }).length, r10 = withY.filter(function (x) { return x.y >= R.yr - 10; }).length, dois = R.items.filter(function (x) { return x.d; }).length, ar = R.items.filter(function (x) { return x.ar; }).length, ys = withY.map(function (x) { return x.y; });
+      tb.innerHTML = '<div class="chips"><span>عدد المراجع: <b>' + n + '</b></span><span>بتاريخ: <b>' + withY.length + '</b></span><span>آخر 5 سنوات: <b>' + (withY.length ? Math.round(r5 / withY.length * 100) : 0) + '%</b> (' + r5 + ')</span><span>آخر 10 سنوات: <b>' + (withY.length ? Math.round(r10 / withY.length * 100) : 0) + '%</b></span><span>DOI: <b>' + dois + '</b></span><span>عربية: <b>' + ar + '</b></span><span>أجنبية: <b>' + (n - ar) + '</b></span>' + (ys.length ? '<span>الأحدث: <b>' + Math.max.apply(null, ys) + '</b></span><span>الأقدم: <b>' + Math.min.apply(null, ys) + '</b></span>' : '') + '</div><div class="wrapt"><table class="t"><thead><tr><th>#</th><th>المرجع</th><th>السنة</th><th>DOI</th></tr></thead><tbody>' + R.items.map(function (x, i) { return '<tr><td class="c">' + (i + 1) + '</td><td dir="auto" class="s">' + esc(x.t) + '</td><td class="c">' + (x.y || '—') + '</td><td class="s" dir="ltr">' + esc(x.d || (x.u ? 'رابط' : '')) + '</td></tr>'; }).join('') + '</tbody></table></div>';
+    } else if (P === 'nums') {
+      tb.innerHTML = NUMP.map(function (p) { var cx = ctxOf(T, new RegExp(p[1].source, p[1].flags), 15, 60), tot = (T.match(new RegExp(p[1].source, p[1].flags)) || []).length; return '<details class="d"' + (tot ? ' open' : '') + '><summary>' + p[0] + ' — ' + tot + '</summary><div>' + (cx.length ? cx.map(function (x) { return '<div class="s" dir="auto">• ' + esc(x.s).replace(/⟦/g, '<mark>').replace(/⟧/g, '</mark>') + '</div>'; }).join('') : '<div class="s">لا نتائج.</div>') + '</div></details>'; }).join('');
+    } else if (P === 'stats') {
+      var S = statsOf(T); tb.innerHTML = '<div class="kpis">' + [['الأحرف', S.chars], ['الكلمات', S.words], ['الجمل', S.sents], ['الفقرات', S.paras], ['متوسط طول الجملة (كلمة)', S.avg], ['الكلمات الفريدة', S.uniq], ['التنوع المعجمي %', S.ttr], ['جمل طويلة (>45)', S.long], ['كلمات عربية', S.ar], ['كلمات إنجليزية', S.en], ['زمن القراءة (دقيقة)', S.mins]].map(function (x) { return '<div><b>' + (+x[1]).toLocaleString('ar-SA') + '</b>' + x[0] + '</div>'; }).join('') + '</div>';
+    }
+  }
+  /* ═ البدء ═ */
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && DIRTY) saveLocal(); });
+  window.addEventListener('beforeunload', function () { if (DIRTY) saveLocal(); });
+  if (DEF) { head(); render(); }
+  netUI(); if (ME && DEF) subMe();
+})();
+</script></body></html>
